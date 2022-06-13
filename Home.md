@@ -1,1 +1,27 @@
-Welcome to the cube-studio wiki!
+# [1 、项目简介](https://github.com/tencentmusic/cube-studio/wiki/1-%E3%80%81%E9%A1%B9%E7%9B%AE%E7%AE%80%E4%BB%8B)
+
+* [1.1 、平台架构和基础组件介绍](https://github.com/tencentmusic/cube-studio/wiki/1.1-%E3%80%81%E5%B9%B3%E5%8F%B0%E6%9E%B6%E6%9E%84%E5%92%8C%E5%9F%BA%E7%A1%80%E7%BB%84%E4%BB%B6%E4%BB%8B%E7%BB%8D)
+
+* [1.2 、平台单机部署](https://github.com/tencentmusic/cube-studio/wiki/1.2-%E3%80%81%E5%B9%B3%E5%8F%B0%E5%8D%95%E6%9C%BA%E9%83%A8%E7%BD%B2)
+
+* [1.3 、平台多机部署](https://github.com/tencentmusic/cube-studio/wiki/1.3-%E3%80%81%E5%B9%B3%E5%8F%B0%E5%A4%9A%E6%9C%BA%E9%83%A8%E7%BD%B2)
+
+* [1.4 、边缘集群方式部署平台](https://github.com/tencentmusic/cube-studio/wiki/1.4-%E3%80%81%E8%BE%B9%E7%BC%98%E9%9B%86%E7%BE%A4%E6%96%B9%E5%BC%8F%E9%83%A8%E7%BD%B2%E5%B9%B3%E5%8F%B0)
+
+* [1.5 、gpu机器加入集群](https://github.com/tencentmusic/cube-studio/wiki/1.5-%E3%80%81gpu%E6%9C%BA%E5%99%A8%E5%8A%A0%E5%85%A5%E9%9B%86%E7%BE%A4)
+
+# [2、平台使用简介](https://github.com/tencentmusic/cube-studio/wiki/2%E3%80%81%E5%B9%B3%E5%8F%B0%E4%BD%BF%E7%94%A8%E7%AE%80%E4%BB%8B)
+
+# [3 、管理员操作说明](https://github.com/tencentmusic/cube-studio/wiki/3-%E3%80%81%E7%AE%A1%E7%90%86%E5%91%98%E6%93%8D%E4%BD%9C%E8%AF%B4%E6%98%8E)
+
+* [3.1 、多集群多项目组调度](https://github.com/tencentmusic/cube-studio/wiki/3.1-%E3%80%81%E5%A4%9A%E9%9B%86%E7%BE%A4%E5%A4%9A%E9%A1%B9%E7%9B%AE%E7%BB%84%E8%B0%83%E5%BA%A6)
+
+# [4. 、开源改造共建](https://github.com/tencentmusic/cube-studio/wiki/4.-%E3%80%81%E5%BC%80%E6%BA%90%E6%94%B9%E9%80%A0%E5%85%B1%E5%BB%BA)
+
+* [4.1 、代码结构简介](https://github.com/tencentmusic/cube-studio/wiki/4.1-%E3%80%81%E4%BB%A3%E7%A0%81%E7%BB%93%E6%9E%84%E7%AE%80%E4%BB%8B)
+
+* [4.2 、前后端本地启动调试](https://github.com/tencentmusic/cube-studio/wiki/4.2-%E3%80%81%E5%89%8D%E5%90%8E%E7%AB%AF%E6%9C%AC%E5%9C%B0%E5%90%AF%E5%8A%A8%E8%B0%83%E8%AF%95)
+
+* [4.3 、开发算法模板](https://github.com/tencentmusic/cube-studio/wiki/4.3-%E3%80%81%E5%BC%80%E5%8F%91%E7%AE%97%E6%B3%95%E6%A8%A1%E6%9D%BF)
+
+* [4.4 、登录 推送功能添加](https://github.com/tencentmusic/cube-studio/wiki/4.4-%E3%80%81%E7%99%BB%E5%BD%95-%E6%8E%A8%E9%80%81%E5%8A%9F%E8%83%BD%E6%B7%BB%E5%8A%A0)
