@@ -16,6 +16,9 @@
 
 * [3.1 、多集群多项目组调度](https://github.com/tencentmusic/cube-studio/wiki/3.1-%E3%80%81%E5%A4%9A%E9%9B%86%E7%BE%A4%E5%A4%9A%E9%A1%B9%E7%9B%AE%E7%BB%84%E8%B0%83%E5%BA%A6)
 
+* [3.2 、管理员操作指南](
+https://github.com/tencentmusic/cube-studio/wiki/3.2-%E3%80%81%E7%AE%A1%E7%90%86%E5%91%98%E6%93%8D%E4%BD%9C%E6%8C%87%E5%8D%97)
+
 # [4. 、开源改造共建](https://github.com/tencentmusic/cube-studio/wiki/4.-%E3%80%81%E5%BC%80%E6%BA%90%E6%94%B9%E9%80%A0%E5%85%B1%E5%BB%BA)
 
 * [4.1 、代码结构简介](https://github.com/tencentmusic/cube-studio/wiki/4.1-%E3%80%81%E4%BB%A3%E7%A0%81%E7%BB%93%E6%9E%84%E7%AE%80%E4%BB%8B)
