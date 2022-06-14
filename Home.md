@@ -12,6 +12,9 @@
 
 # [2、平台使用简介](https://github.com/tencentmusic/cube-studio/wiki/2%E3%80%81%E5%B9%B3%E5%8F%B0%E4%BD%BF%E7%94%A8%E7%AE%80%E4%BB%8B)
 
+* [2.1 、新人用户使用指南](
+https://github.com/tencentmusic/cube-studio/wiki/2.1-%E3%80%81%E6%96%B0%E4%BA%BA%E7%94%A8%E6%88%B7%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97)
+
 # [3 、管理员操作说明](https://github.com/tencentmusic/cube-studio/wiki/3-%E3%80%81%E7%AE%A1%E7%90%86%E5%91%98%E6%93%8D%E4%BD%9C%E8%AF%B4%E6%98%8E)
 
 * [3.1 、多集群多项目组调度](https://github.com/tencentmusic/cube-studio/wiki/3.1-%E3%80%81%E5%A4%9A%E9%9B%86%E7%BE%A4%E5%A4%9A%E9%A1%B9%E7%9B%AE%E7%BB%84%E8%B0%83%E5%BA%A6)
