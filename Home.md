@@ -17,6 +17,31 @@ https://github.com/tencentmusic/cube-studio/wiki/2.1-%E3%80%81%E6%96%B0%E4%BA%BA
 
 * [2.2 、构建镜像](https://github.com/tencentmusic/cube-studio/wiki/2.2-%E3%80%81%E6%9E%84%E5%BB%BA%E9%95%9C%E5%83%8F)
 
+* [2.3 、模板开发](https://github.com/tencentmusic/cube-studio/wiki/4.3-%E3%80%81%E5%BC%80%E5%8F%91%E7%AE%97%E6%B3%95%E6%A8%A1%E6%9D%BF)
+
+  * [2.3.1 、模板-数据导入导出-datax(单机)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/datax)
+  * [2.3.2 、模板-数据处理-volcanojob(分布式)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/volcano)
+  * [2.3.3 、模板-数据处理-ray(分布式)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/ray)
+  * [2.3.1 、模板-机器学习-ray-sklearn(分布式)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/ray_sklearn)
+  * [2.3.1 、模板-机器学习-xgb(单机)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/xgb_train_and_predict)
+  * [2.3.1 、模板-tf深度学习-tfjob-runner(分布式)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/tf_keras_train)
+  * [2.3.1 、模板-tf深度学习-tfjob-plain(分布式)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/tf_plain_train)
+  * [2.3.1 、模板-tf深度学习-tfjob-train(分布式)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/tf_distributed_train)
+  * [2.3.1 、模板-tf深度学习-tf-model-evaluation(单机)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/tf_model_evaluation)
+  * [2.3.1 、模板-tf深度学习-tf-distribute-model-evaluation(分布式)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/tf_distributed_evaluation)
+  * [2.3.1 、模板-tf深度学习-tf-model-offline-predict
+(单机)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/tf_model_offline_predict)
+  * [2.3.1 、模板-pytorch深度学习-pytorchjob-train(分布式)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/pytorch_distributed_train_k8s)
+  * [2.3.1 、模板-pytorch深度学习-horovod(分布式)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/horovod)
+  * [2.3.1 、模板-模型服务化-deploy-service(单机)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/deploy-service)
+  * [2.3.1 、模板-多媒体类-media-download(分布式)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/video-audio)
+  * [2.3.1 、模板-多媒体类-video-img(分布式)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/video-audio)
+  * [2.3.1 、模板-多媒体类-video-audio(分布式)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/video-audio)
+  * [2.3.1 、模板-多媒体类-model-offline-predict(分布式)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/model_offline_predict)
+  * [2.3.1 、模板-多媒体类-kaldi-distributed-on-volcanojob(分布式)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/kaldi_distributed_on_volcanojob)
+  * [2.3.1 、模板-多媒体类-object-detection-on-darknet(单机)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/object_detection_on_darknet)
+
+
 # [3 、管理员操作说明](https://github.com/tencentmusic/cube-studio/wiki/3-%E3%80%81%E7%AE%A1%E7%90%86%E5%91%98%E6%93%8D%E4%BD%9C%E8%AF%B4%E6%98%8E)
 
 * [3.1 、多集群多项目组调度](https://github.com/tencentmusic/cube-studio/wiki/3.1-%E3%80%81%E5%A4%9A%E9%9B%86%E7%BE%A4%E5%A4%9A%E9%A1%B9%E7%9B%AE%E7%BB%84%E8%B0%83%E5%BA%A6)
