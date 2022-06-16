@@ -12,7 +12,7 @@
 
   * [1.3.3 、平台架构-在线开发和镜像构建](https://github.com/tencentmusic/cube-studio/wiki/%E5%B9%B3%E5%8F%B0%E6%9E%B6%E6%9E%84-%E5%9C%A8%E7%BA%BF%E5%BC%80%E5%8F%91)
 
-  * [1.3.4 、平台架构-任务流](https://github.com/tencentmusic/cube-studio/wiki/%E5%B9%B3%E5%8F%B0%E6%9E%B6%E6%9E%84-%E5%9C%A8%E7%BA%BF%E5%BC%80%E5%8F%91)
+  * [1.3.4 、平台架构-ML任务流](https://github.com/tencentmusic/cube-studio/wiki/%E5%B9%B3%E5%8F%B0%E6%9E%B6%E6%9E%84-ML%E4%BB%BB%E5%8A%A1%E6%B5%81)
  
   * [1.3.5 、平台架构-超参搜索](https://github.com/tencentmusic/cube-studio/wiki/%E5%B9%B3%E5%8F%B0%E6%9E%B6%E6%9E%84-%E5%9C%A8%E7%BA%BF%E5%BC%80%E5%8F%91)
 
