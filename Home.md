@@ -1,3 +1,5 @@
+![image](https://user-images.githubusercontent.com/20157705/167534673-322f4784-e240-451e-875e-ada57f121418.png)
+
 # 1 、项目简介
 
 * [1.1 、平台简介](https://github.com/tencentmusic/cube-studio/wiki/1-%E3%80%81%E9%A1%B9%E7%9B%AE%E7%AE%80%E4%BB%8B)
