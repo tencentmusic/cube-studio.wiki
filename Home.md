@@ -14,7 +14,7 @@
 
   * [1.3.4 、平台架构4](https://github.com/tencentmusic/cube-studio/wiki/1.1-%E3%80%81%E5%B9%B3%E5%8F%B0%E6%9E%B6%E6%9E%84%E5%92%8C%E5%9F%BA%E7%A1%80%E7%BB%84%E4%BB%B6%E4%BB%8B%E7%BB%8D)
 
-  * [1.3.5 、平台架构5](https://github.com/tencentmusic/cube-studio/wiki/1.1-%E3%80%81%E5%B9%B3%E5%8F%B0%E6%9E%B6%E6%9E%84%E5%92%8C%E5%9F%BA%E7%A1%80%E7%BB%84%E4%BB%B6%E4%BB%8B%E7%BB%8D)
+  * [1.3.5 、平台架构-推理服务](https://github.com/tencentmusic/cube-studio/wiki/%E5%B9%B3%E5%8F%B0%E6%9E%B6%E6%9E%84-%E6%8E%A8%E7%90%86%E6%9C%8D%E5%8A%A1)
 
   * [1.3.6 、平台架构-prometheus/grafana监控体系](https://github.com/tencentmusic/cube-studio/wiki/prometheus-grafana%E7%9B%91%E6%8E%A7%E4%BD%93%E7%B3%BB)
 
