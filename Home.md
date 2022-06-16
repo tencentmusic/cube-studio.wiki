@@ -59,7 +59,6 @@ https://github.com/tencentmusic/cube-studio/wiki/2.1-%E3%80%81%E6%96%B0%E4%BA%BA
   * [2.3.1 、模板-多媒体类-kaldi-distributed-on-volcanojob(分布式)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/kaldi_distributed_on_volcanojob)
   * [2.3.1 、模板-多媒体类-object-detection-on-darknet(单机)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/object_detection_on_darknet)
 
-
 # [3 、管理员操作说明](https://github.com/tencentmusic/cube-studio/wiki/3-%E3%80%81%E7%AE%A1%E7%90%86%E5%91%98%E6%93%8D%E4%BD%9C%E8%AF%B4%E6%98%8E)
 
 * [3.1 、多集群多项目组调度](https://github.com/tencentmusic/cube-studio/wiki/3.1-%E3%80%81%E5%A4%9A%E9%9B%86%E7%BE%A4%E5%A4%9A%E9%A1%B9%E7%9B%AE%E7%BB%84%E8%B0%83%E5%BA%A6)
@@ -67,12 +66,18 @@ https://github.com/tencentmusic/cube-studio/wiki/2.1-%E3%80%81%E6%96%B0%E4%BA%BA
 * [3.2 、管理员操作指南](
 https://github.com/tencentmusic/cube-studio/wiki/3.2-%E3%80%81%E7%AE%A1%E7%90%86%E5%91%98%E6%93%8D%E4%BD%9C%E6%8C%87%E5%8D%97)
 
+* [3.3 、自定义配置文件](
+https://github.com/tencentmusic/cube-studio/wiki/3.2-%E3%80%81%E7%AE%A1%E7%90%86%E5%91%98%E6%93%8D%E4%BD%9C%E6%8C%87%E5%8D%97)
+
+
 # [4. 、开源改造共建](https://github.com/tencentmusic/cube-studio/wiki/4.-%E3%80%81%E5%BC%80%E6%BA%90%E6%94%B9%E9%80%A0%E5%85%B1%E5%BB%BA)
 
-* [4.1 、代码结构简介](https://github.com/tencentmusic/cube-studio/wiki/4.1-%E3%80%81%E4%BB%A3%E7%A0%81%E7%BB%93%E6%9E%84%E7%AE%80%E4%BB%8B)
+* [4.1 、fab python开发框架](https://github.com/tencentmusic/cube-studio/wiki/fab-python%E5%BC%80%E5%8F%91%E6%A1%86%E6%9E%B6)
 
-* [4.2 、前后端本地启动调试](https://github.com/tencentmusic/cube-studio/wiki/4.2-%E3%80%81%E5%89%8D%E5%90%8E%E7%AB%AF%E6%9C%AC%E5%9C%B0%E5%90%AF%E5%8A%A8%E8%B0%83%E8%AF%95)
+* [4.2 、代码结构简介](https://github.com/tencentmusic/cube-studio/wiki/4.1-%E3%80%81%E4%BB%A3%E7%A0%81%E7%BB%93%E6%9E%84%E7%AE%80%E4%BB%8B)
 
-* [4.3 、开发算法模板](https://github.com/tencentmusic/cube-studio/wiki/4.3-%E3%80%81%E5%BC%80%E5%8F%91%E7%AE%97%E6%B3%95%E6%A8%A1%E6%9D%BF)
+* [4.3 、前后端本地启动调试](https://github.com/tencentmusic/cube-studio/wiki/4.2-%E3%80%81%E5%89%8D%E5%90%8E%E7%AB%AF%E6%9C%AC%E5%9C%B0%E5%90%AF%E5%8A%A8%E8%B0%83%E8%AF%95)
 
-* [4.4 、登录 推送功能添加](https://github.com/tencentmusic/cube-studio/wiki/4.4-%E3%80%81%E7%99%BB%E5%BD%95-%E6%8E%A8%E9%80%81%E5%8A%9F%E8%83%BD%E6%B7%BB%E5%8A%A0)
+* [4.4 、开发算法模板](https://github.com/tencentmusic/cube-studio/wiki/4.3-%E3%80%81%E5%BC%80%E5%8F%91%E7%AE%97%E6%B3%95%E6%A8%A1%E6%9D%BF)
+
+* [4.5 、登录 推送功能添加](https://github.com/tencentmusic/cube-studio/wiki/4.4-%E3%80%81%E7%99%BB%E5%BD%95-%E6%8E%A8%E9%80%81%E5%8A%9F%E8%83%BD%E6%B7%BB%E5%8A%A0)
