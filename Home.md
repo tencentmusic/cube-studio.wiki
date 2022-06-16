@@ -16,6 +16,8 @@
 
   * [1.3.5 、平台架构5](https://github.com/tencentmusic/cube-studio/wiki/1.1-%E3%80%81%E5%B9%B3%E5%8F%B0%E6%9E%B6%E6%9E%84%E5%92%8C%E5%9F%BA%E7%A1%80%E7%BB%84%E4%BB%B6%E4%BB%8B%E7%BB%8D)
 
+  * [1.3.6 、平台架构-prometheus监控体系](https://github.com/tencentmusic/cube-studio/wiki/1.1-%E3%80%81%E5%B9%B3%E5%8F%B0%E6%9E%B6%E6%9E%84%E5%92%8C%E5%9F%BA%E7%A1%80%E7%BB%84%E4%BB%B6%E4%BB%8B%E7%BB%8D)
+
 * [1.2 、使用rancher自建k8s集群](https://github.com/tencentmusic/cube-studio/wiki/%E4%BD%BF%E7%94%A8rancher%E8%87%AA%E5%BB%BAk8s%E9%9B%86%E7%BE%A4)(可以使用自己的k8s集群)
 
 * [1.3 、平台单机部署](https://github.com/tencentmusic/cube-studio/wiki/1.2-%E3%80%81%E5%B9%B3%E5%8F%B0%E5%8D%95%E6%9C%BA%E9%83%A8%E7%BD%B2)
