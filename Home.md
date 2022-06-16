@@ -6,7 +6,7 @@
 
 * 1.3 、平台架构
 
-  * [1.3.1 、平台架构1](https://github.com/tencentmusic/cube-studio/wiki/1.1-%E3%80%81%E5%B9%B3%E5%8F%B0%E6%9E%B6%E6%9E%84%E5%92%8C%E5%9F%BA%E7%A1%80%E7%BB%84%E4%BB%B6%E4%BB%8B%E7%BB%8D)
+  * [1.3.1 、平台架构-云原生基础](https://github.com/tencentmusic/cube-studio/wiki/%E5%B9%B3%E5%8F%B0%E6%9E%B6%E6%9E%84-%E4%BA%91%E5%8E%9F%E7%94%9F%E4%BE%9D%E8%B5%96)
 
   * [1.3.2 、平台架构2](https://github.com/tencentmusic/cube-studio/wiki/1.1-%E3%80%81%E5%B9%B3%E5%8F%B0%E6%9E%B6%E6%9E%84%E5%92%8C%E5%9F%BA%E7%A1%80%E7%BB%84%E4%BB%B6%E4%BB%8B%E7%BB%8D)
 
