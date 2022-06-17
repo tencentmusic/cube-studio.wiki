@@ -83,6 +83,6 @@ https://github.com/tencentmusic/cube-studio/wiki/2.1-%E3%80%81%E6%96%B0%E4%BA%BA
 
 * [4.3 、前后端本地启动调试](https://github.com/tencentmusic/cube-studio/wiki/4.2-%E3%80%81%E5%89%8D%E5%90%8E%E7%AB%AF%E6%9C%AC%E5%9C%B0%E5%90%AF%E5%8A%A8%E8%B0%83%E8%AF%95)
 
-* [4.4 、开发算法模板](https://github.com/tencentmusic/cube-studio/wiki/4.3-%E3%80%81%E5%BC%80%E5%8F%91%E7%AE%97%E6%B3%95%E6%A8%A1%E6%9D%BF)
+* [4.4 、开发算法模板](https://github.com/tencentmusic/cube-studio/wiki/%E5%BC%80%E5%8F%91%E7%AE%97%E6%B3%95%E6%A8%A1%E6%9D%BF)
 
 * [4.5 、登录 推送功能添加](https://github.com/tencentmusic/cube-studio/wiki/4.4-%E3%80%81%E7%99%BB%E5%BD%95-%E6%8E%A8%E9%80%81%E5%8A%9F%E8%83%BD%E6%B7%BB%E5%8A%A0)
