@@ -35,7 +35,7 @@
 
 * [1.6 、gpu机器加入集群](https://github.com/tencentmusic/cube-studio/wiki/1.5-%E3%80%81gpu%E6%9C%BA%E5%99%A8%E5%8A%A0%E5%85%A5%E9%9B%86%E7%BE%A4)
 
-# [2、平台使用简介](https://github.com/tencentmusic/cube-studio/wiki/2%E3%80%81%E5%B9%B3%E5%8F%B0%E4%BD%BF%E7%94%A8%E7%AE%80%E4%BB%8B)
+# 2、平台使用简介
 
 * [2.1 、新人用户使用指南](
 https://github.com/tencentmusic/cube-studio/wiki/2.1-%E3%80%81%E6%96%B0%E4%BA%BA%E7%94%A8%E6%88%B7%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97)
