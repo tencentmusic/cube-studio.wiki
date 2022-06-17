@@ -42,7 +42,7 @@ https://github.com/tencentmusic/cube-studio/wiki/2.1-%E3%80%81%E6%96%B0%E4%BA%BA
 
 * [2.2 、构建镜像](https://github.com/tencentmusic/cube-studio/wiki/2.2-%E3%80%81%E6%9E%84%E5%BB%BA%E9%95%9C%E5%83%8F)
 
-* [2.3 、模板开发](https://github.com/tencentmusic/cube-studio/wiki/4.3-%E3%80%81%E5%BC%80%E5%8F%91%E7%AE%97%E6%B3%95%E6%A8%A1%E6%9D%BF)
+* 2.3 、模板使用
 
   * [2.3.1 、模板-数据导入导出-datax(单机)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/datax)
   * [2.3.2 、模板-数据处理-volcanojob(分布式)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/volcano)
