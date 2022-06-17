@@ -56,7 +56,7 @@
   * [2.3.1 、模板-tf深度学习-tf-model-offline-predict
 (单机)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/tf_model_offline_predict)
   * [2.3.1 、模板-pytorch深度学习-pytorchjob-train(分布式)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/pytorch_distributed_train_k8s)
-  * [2.3.1 、模板-pytorch深度学习-horovod(分布式)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/horovod)
+  * [2.3.1 、模板-tf/pytorch深度学习-horovod(分布式)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/horovod)
   * [2.3.1 、模板-模型服务化-deploy-service(单机)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/deploy-service)
   * [2.3.1 、模板-多媒体类-media-download(分布式)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/video-audio)
   * [2.3.1 、模板-多媒体类-video-img(分布式)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/video-audio)
