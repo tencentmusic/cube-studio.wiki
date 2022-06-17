@@ -73,8 +73,7 @@ https://github.com/tencentmusic/cube-studio/wiki/2.1-%E3%80%81%E6%96%B0%E4%BA%BA
 * [3.2 、管理员操作指南](
 https://github.com/tencentmusic/cube-studio/wiki/3.2-%E3%80%81%E7%AE%A1%E7%90%86%E5%91%98%E6%93%8D%E4%BD%9C%E6%8C%87%E5%8D%97)
 
-* [3.3 、自定义配置文件](
-https://github.com/tencentmusic/cube-studio/wiki/3.2-%E3%80%81%E7%AE%A1%E7%90%86%E5%91%98%E6%93%8D%E4%BD%9C%E6%8C%87%E5%8D%97)
+* [3.3 、自定义配置文件](https://github.com/tencentmusic/cube-studio/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6)
 
 
 # [4. 、开源改造共建](https://github.com/tencentmusic/cube-studio/wiki/4.-%E3%80%81%E5%BC%80%E6%BA%90%E6%94%B9%E9%80%A0%E5%85%B1%E5%BB%BA)
