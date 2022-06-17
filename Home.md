@@ -29,7 +29,7 @@
 
 * [1.3 、平台单机部署](https://github.com/tencentmusic/cube-studio/wiki/1.2-%E3%80%81%E5%B9%B3%E5%8F%B0%E5%8D%95%E6%9C%BA%E9%83%A8%E7%BD%B2)
 
-* [1.4 、平台多机多集群部署](https://github.com/tencentmusic/cube-studio/wiki/1.3-%E3%80%81%E5%B9%B3%E5%8F%B0%E5%A4%9A%E6%9C%BA%E9%83%A8%E7%BD%B2)
+* [1.4 、平台多机多集群部署](https://github.com/tencentmusic/cube-studio/wiki/1.3-%E3%80%81%E5%B9%B3%E5%8F%B0%E5%A4%9A%E6%9C%BA%E5%A4%9A%E9%9B%86%E7%BE%A4%E9%83%A8%E7%BD%B2)
 
 * [1.5 、边缘集群方式部署平台](https://github.com/tencentmusic/cube-studio/wiki/1.4-%E3%80%81%E8%BE%B9%E7%BC%98%E9%9B%86%E7%BE%A4%E6%96%B9%E5%BC%8F%E9%83%A8%E7%BD%B2%E5%B9%B3%E5%8F%B0)
 
