@@ -66,7 +66,7 @@ https://github.com/tencentmusic/cube-studio/wiki/2.1-%E3%80%81%E6%96%B0%E4%BA%BA
   * [2.3.1 、模板-多媒体类-kaldi-distributed-on-volcanojob(分布式)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/kaldi_distributed_on_volcanojob)
   * [2.3.1 、模板-多媒体类-object-detection-on-darknet(单机)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/object_detection_on_darknet)
 
-# [3 、管理员操作说明](https://github.com/tencentmusic/cube-studio/wiki/3-%E3%80%81%E7%AE%A1%E7%90%86%E5%91%98%E6%93%8D%E4%BD%9C%E8%AF%B4%E6%98%8E)
+# 3 、管理员操作说明
 
 * [3.1 、多集群多项目组调度](https://github.com/tencentmusic/cube-studio/wiki/3.1-%E3%80%81%E5%A4%9A%E9%9B%86%E7%BE%A4%E5%A4%9A%E9%A1%B9%E7%9B%AE%E7%BB%84%E8%B0%83%E5%BA%A6)
 
