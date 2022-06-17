@@ -29,7 +29,7 @@
 
 * [1.3 、平台单机部署](https://github.com/tencentmusic/cube-studio/wiki/1.2-%E3%80%81%E5%B9%B3%E5%8F%B0%E5%8D%95%E6%9C%BA%E9%83%A8%E7%BD%B2)
 
-* [1.4 、平台多机多集群部署](https://github.com/tencentmusic/cube-studio/wiki/1.3-%E3%80%81%E5%B9%B3%E5%8F%B0%E5%A4%9A%E6%9C%BA%E5%A4%9A%E9%9B%86%E7%BE%A4%E9%83%A8%E7%BD%B2)
+* [1.4 、平台多机、多集群、多项目组 部署调度](https://github.com/tencentmusic/cube-studio/wiki/3.1-%E3%80%81%E5%A4%9A%E6%9C%BA%E3%80%81%E5%A4%9A%E9%9B%86%E7%BE%A4%E3%80%81%E5%A4%9A%E9%A1%B9%E7%9B%AE%E7%BB%84-%E9%83%A8%E7%BD%B2%E8%B0%83%E5%BA%A6)
 
 * [1.5 、边缘集群方式部署平台](https://github.com/tencentmusic/cube-studio/wiki/1.4-%E3%80%81%E8%BE%B9%E7%BC%98%E9%9B%86%E7%BE%A4%E6%96%B9%E5%BC%8F%E9%83%A8%E7%BD%B2%E5%B9%B3%E5%8F%B0)
 
@@ -67,8 +67,6 @@ https://github.com/tencentmusic/cube-studio/wiki/2.1-%E3%80%81%E6%96%B0%E4%BA%BA
   * [2.3.1 、模板-多媒体类-object-detection-on-darknet(单机)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/object_detection_on_darknet)
 
 # 3 、管理员操作说明
-
-* [3.1 、多集群多项目组调度](https://github.com/tencentmusic/cube-studio/wiki/3.1-%E3%80%81%E5%A4%9A%E9%9B%86%E7%BE%A4%E5%A4%9A%E9%A1%B9%E7%9B%AE%E7%BB%84%E8%B0%83%E5%BA%A6)
 
 * [3.2 、管理员操作指南](https://github.com/tencentmusic/cube-studio/wiki/%E7%AE%A1%E7%90%86%E5%91%98%E6%93%8D%E4%BD%9C%E6%8C%87%E5%8D%97)
 
