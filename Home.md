@@ -75,14 +75,14 @@
 
 # [4. 、开源改造共建](https://github.com/tencentmusic/cube-studio/wiki/%E5%BC%80%E6%BA%90%E6%94%B9%E9%80%A0%E5%85%B1%E5%BB%BA)
 
-* [4.1 、fab python开发框架](https://github.com/tencentmusic/cube-studio/wiki/fab-python%E5%BC%80%E5%8F%91%E6%A1%86%E6%9E%B6)
+* [4.1 、平台开发：fab python开发框架](https://github.com/tencentmusic/cube-studio/wiki/fab-python%E5%BC%80%E5%8F%91%E6%A1%86%E6%9E%B6)
 
-* [4.2 、代码结构简介](https://github.com/tencentmusic/cube-studio/wiki/%E4%BB%A3%E7%A0%81%E7%BB%93%E6%9E%84%E7%AE%80%E4%BB%8B)
+* [4.2 、平台开发：代码结构简介](https://github.com/tencentmusic/cube-studio/wiki/%E4%BB%A3%E7%A0%81%E7%BB%93%E6%9E%84%E7%AE%80%E4%BB%8B)
 
-* [4.3 、前后端本地启动调试](https://github.com/tencentmusic/cube-studio/wiki/%E5%89%8D%E5%90%8E%E7%AB%AF%E6%9C%AC%E5%9C%B0%E5%90%AF%E5%8A%A8%E8%B0%83%E8%AF%95)
+* [4.3 、平台开发：前后端本地启动调试](https://github.com/tencentmusic/cube-studio/wiki/%E5%89%8D%E5%90%8E%E7%AB%AF%E6%9C%AC%E5%9C%B0%E5%90%AF%E5%8A%A8%E8%B0%83%E8%AF%95)
 
-* [4.4 、开发算法模板](https://github.com/tencentmusic/cube-studio/wiki/%E5%BC%80%E5%8F%91%E7%AE%97%E6%B3%95%E6%A8%A1%E6%9D%BF)
+* [4.4 、平台开发：登录 推送功能添加](https://github.com/tencentmusic/cube-studio/wiki/%E7%99%BB%E5%BD%95-%E6%8E%A8%E9%80%81%E5%8A%9F%E8%83%BD%E6%B7%BB%E5%8A%A0)
 
-* [4.5 、登录 推送功能添加](https://github.com/tencentmusic/cube-studio/wiki/%E7%99%BB%E5%BD%95-%E6%8E%A8%E9%80%81%E5%8A%9F%E8%83%BD%E6%B7%BB%E5%8A%A0)
+* [4.5 、平台开发：api开放](https://github.com/tencentmusic/cube-studio/wiki/API-%E6%8E%A5%E5%8F%A3)
 
-* [4.6 、api开放](https://github.com/tencentmusic/cube-studio/wiki/API-%E6%8E%A5%E5%8F%A3)
+* [4.6 、算法开发：开发算法模板](https://github.com/tencentmusic/cube-studio/wiki/%E5%BC%80%E5%8F%91%E7%AE%97%E6%B3%95%E6%A8%A1%E6%9D%BF)
