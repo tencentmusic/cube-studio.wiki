@@ -65,6 +65,12 @@
   * [2.3.1 、模板-多媒体类-kaldi-distributed-on-volcanojob(分布式)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/kaldi_distributed_on_volcanojob)
   * [2.3.1 、模板-多媒体类-object-detection-on-darknet(单机)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/object_detection_on_darknet)
 
+* [2.4 、推理服务部署](https://github.com/tencentmusic/cube-studio/wiki/%E6%A8%A1%E5%9E%8B%E6%8E%A8%E7%90%86)
+  * [2.4.1 、tfserving]()
+  * [2.4.2 、torch-server]()
+  * [2.4.3 、onnxruntime]()
+  * [2.4.4 、triton]()
+
 # 3 、管理员操作说明
 
 * [3.1 、管理员操作指南](https://github.com/tencentmusic/cube-studio/wiki/%E7%AE%A1%E7%90%86%E5%91%98%E6%93%8D%E4%BD%9C%E6%8C%87%E5%8D%97)
