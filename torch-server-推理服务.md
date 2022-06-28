@@ -3,10 +3,10 @@
 
 ```
 pytorch: 
-ai.tencentmusic.com/tme-public/torchserve:0.5.0-cpu
-ai.tencentmusic.com/tme-public/torchserve:0.5.0-gpu
-ai.tencentmusic.com/tme-public/torchserve:0.4.2-cpu
-ai.tencentmusic.com/tme-public/torchserve:0.4.2-gpu
+ccr.ccs.tencentyun.com/cube-studio/torchserve:0.5.0-cpu
+ccr.ccs.tencentyun.com/cube-studio/torchserve:0.5.0-gpu
+ccr.ccs.tencentyun.com/cube-studio/torchserve:0.4.2-cpu
+ccr.ccs.tencentyun.com/cube-studio/torchserve:0.4.2-gpu
 ```
 支持的torch版本参考：https://github.com/pytorch/serve/releases
 ```
