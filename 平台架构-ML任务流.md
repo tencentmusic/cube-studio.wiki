@@ -61,7 +61,17 @@ pod调度情况，可以最真实的反应每个任务或分布式任务的状�
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/9b091a31cfc34868bc403862666fb61e.png?x-oss-process=image/watermark,type_d3F5LXplbmhlaQ,shadow_50,text_Q1NETiBA6IW-6K6v5pWw5o2u5p625p6E5biI,size_20,color_FFFFFF,t_70,g_se,x_16)
 并且对同一个pipeline，区分对待手动运行和定时调度两种实例。
 
+注意：
+ - 定时调度由celery定时任务make_timerun_config进行控制
+ - pipeline扩展参数中cronjob_start_time用来控制 历史任务的补录时间起点。（修改pipeline调度类型和crontab会重置cronjob_start_time为当前时间）
+ - pipeline参数中需要使用execution_date才能在补录时保留实例时间点状态
+ - pipeline的depends_on_past参数控制新的实例运行是否要关注上一次实例是否完成
+ - pipeline的expired_limit参数控制过往未调度实例只保留多少个最新实例运行，更久远实例过期。
+ - pipeline的max_active_runs参数控制最多同时并行多少个调度实例运行
+
+
 ## 定时调度记录
+
 查看路径：训练-定时调度记录
 
 字段说明：执行时间为这个pipeline本次调度该发起的时间点
@@ -71,6 +81,8 @@ pod调度情况，可以最真实的反应每个任务或分布式任务的状�
 1、平台会根据pipeline的配置决定是否发起调度。
 2、状态链接中可以看到本地调度发起的workflow的运行情况
 3、日志链接中可以看到本地调度发起的日志
+
+
 
 # 开放式插件
 
