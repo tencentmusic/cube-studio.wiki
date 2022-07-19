@@ -68,6 +68,7 @@ pod调度情况，可以最真实的反应每个任务或分布式任务的状�
  - pipeline的depends_on_past参数控制新的实例运行是否要关注上一次实例是否完成
  - pipeline的expired_limit参数控制过往未调度实例只保留多少个最新实例运行，更久远实例过期。
  - pipeline的max_active_runs参数控制最多同时并行多少个调度实例运行
+ - 最大并发周期为全局变量PIPELINE_TASK_CRON_RESOLUTION=10分钟一次
 
 
 ## 定时调度记录
