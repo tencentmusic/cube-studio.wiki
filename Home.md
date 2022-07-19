@@ -45,9 +45,11 @@
 
   * [2.3.1 、模板-数据导入导出-datax(单机)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/datax)
   * [2.3.2 、模板-数据处理-volcanojob(分布式)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/volcano)
+  * [2.3.3 、模板-数据处理-spark(分布式)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/spark)
   * [2.3.3 、模板-数据处理-ray(分布式)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/ray)
   * [2.3.1 、模板-机器学习-ray-sklearn(分布式)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/ray_sklearn)
   * [2.3.1 、模板-机器学习-xgb(单机)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/xgb_train_and_predict)
+  * [2.3.1 、模板-tf深度学习-tfjob(分布式)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/tf_distributed_train_k8s)
   * [2.3.1 、模板-tf深度学习-tfjob-runner(分布式)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/tf_keras_train)
   * [2.3.1 、模板-tf深度学习-tfjob-plain(分布式)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/tf_plain_train)
   * [2.3.1 、模板-tf深度学习-tfjob-train(分布式)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/tf_distributed_train)
