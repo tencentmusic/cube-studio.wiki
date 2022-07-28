@@ -1,5 +1,5 @@
 
-# 保存模型添加服务化签名
+# 保存saved_model模型添加服务化签名
 
 tf.keras.Model 会自动指定服务上线签名
 
@@ -32,7 +32,6 @@ signature_def['serving_default']:
 
 ## 镜像
 
-
 ```
 tensorflow:
 tensorflow/serving:1.11.0
@@ -58,10 +57,6 @@ tensorflow/serving:2.5.2-gpu
 tensorflow/serving:2.6.0
 tensorflow/serving:2.6.0-gpu
 ```
-
-## 模型服务化(兼容运维系统)基础镜像
-
-基于上面的镜像构建开发生产镜像。参考前面《构建镜像常用环境》
 
 ## 模型文件目录结构
 
@@ -189,9 +184,13 @@ TF_CPP_VMODULE=http_server=1    api请求日志
 ```
 
 支持的启动参数：https://github.com/tensorflow/serving/blob/master/tensorflow_serving/model_servers/main.cc#L59 
+
 内存申请，cpu申请，gpu申请：按需申请。
+
 域名：按具体业务填写
+
 镜像：选取合适版本镜像
+
 端口：8501
 
 # tfserving api访问
@@ -224,15 +223,22 @@ Predict API
 
 ```
 POST http://host:port/v1/models/${MODEL_NAME}[/versions/${VERSION}|/labels/${LABEL}]:predict
+
 示例：
+
 http://xx.xx.xx.xx/v1/models/my_model1/versions/20210924:predict
+```
+
 # 生产中建议不使用版本，这样能做到无缝切换，版本
+
 http://xx.xx.xx.xx/v1/models/my_model1:predict
 
 shell 示例：
-curl -d '{"instances": [1.0, 2.0, 5.0]}' -X POST http://xx.xx.xx/v1/models/my_model1/versions/20210924:predict
+
+`curl -d '{"instances": [1.0, 2.0, 5.0]}' -X POST http://xx.xx.xx/v1/models/my_model1/versions/20210924:predict`
 
 python示例json：
+```
 req_json = {
     "instances":[
         {
@@ -246,9 +252,10 @@ predict_request = json.dumps(req_json)
 response = requests.post(SERVER_URL, data=predict_request)
 response.raise_for_status()
 print(response.json())
-
+```
 
 python推理图片：
+```
 jpeg_rgb = Image.open(io.BytesIO(open(IMAGE_PATH,"rb").read()))
 jpeg_rgb = np.expand_dims(np.array(jpeg_rgb) / 255.0, 0).tolist()
 predict_request = json.dumps({'instances': jpeg_rgb})
