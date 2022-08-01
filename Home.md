@@ -81,7 +81,7 @@
 
 * [3.3 、自定义notebook镜像](https://github.com/tencentmusic/cube-studio/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89notebook%E9%95%9C%E5%83%8F)
 
-# [4. 、开源改造](https://github.com/tencentmusic/cube-studio/wiki/%E5%BC%80%E6%BA%90%E6%94%B9%E9%80%A0%E5%85%B1%E5%BB%BA)
+# 4. 、开源改造
 
 * [4.1 、平台开发：fab python开发框架](https://github.com/tencentmusic/cube-studio/wiki/fab-python%E5%BC%80%E5%8F%91%E6%A1%86%E6%9E%B6)
 
