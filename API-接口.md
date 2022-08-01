@@ -1,33 +1,78 @@
+# 菜单信息接口
+
+[/myapp/menu](https://github.com/tencentmusic/cube-studio/blob/master/myapp/views/home.py)
+
+```
+[
+    {
+        "name": '$name',
+        "title": '导航中文名',
+        "icon": '$svg',
+        "children": [
+            {
+                "name": '$name',
+                "title": '导航中文名',
+                "isMenu": true,
+                "children": [
+                    {
+                        "name": '$name',
+                        "title": '导航中文名',
+                        "icon": '$svg',
+                        "menu_type": "api",
+                        "url": "/xx_modelview/api"
+                    },
+                    {
+                        "name": '$name',
+                        "title": '导航中文名',
+                        "icon": '$svg',
+                        "menu_type": "api",
+                        "url": "/xx_modelview/api"
+                    },
+                ]
+            },
+        ]
+    },
+    {
+        "name": '$name',
+        "title": '导航中文名',
+        "icon": '$svg',
+        "children": [
+            {
+                "name": '$name',
+                "title": '导航中文名',
+                "icon": '$svg',
+                "menu_type": "link",
+                "url": "http://xx.xx/xx/"
+            },
+        ]
+    }
+]
+```
 
 # 基本路由
-在线web操作基础路由：http://x.x.x.x/$view/  
+
 json api操作基础路由：http://x.x.x.x/$view/api/  
 
 # web url和api url
 
 add操作：
 ```
- - web：(POST)：http://x.x.x.x/$view/add
  - api：(POST)：http://x.x.x.x/$view/api/
 ```
 edit操作：
 ```
- - web：(POST)：http://x.x.x.x/$view/edit/<id>
  - api：(PUT)：http://x.x.x.x/$view/api/<id>
 ```
 show操作：
 ```
- - web：(GET)：http://x.x.x.x/$view/show/<id>
  - api：(GET)：http://x.x.x.x/$view/api/<id>
 ```
 delete操作：
 ```
- - web：(GET)：http://x.x.x.x/$view/delete/<id>
  - api：(DELETE)：http://x.x.x.x/$view/api/<id>
 ```
 list操作：
 ```
- - web：(GET)：：http://x.x.x.x/$view/list/
  - api：(GET)：http://x.x.x.x/$view/api/
 ```
 action操作：
@@ -47,20 +92,26 @@ action操作：
 | :--- | :--- | :--- |
 | 项目管理| project_modelview| project|
 | 项目成员管理| project_user_modelview| project_user |
+| hive库表管理| metadata_table_modelview |  metadata_table |
+| 指标管理| metadata_metric_modelview |  metadata_metric |
+| 维表管理| dimension_table_modelview |  dimension |
+| 数据集管理| dataset_modelview |  dataset |
 | 仓库管理| repository_modelview|  repository |
+| docker构建管理| docker_modelview|   docker |
 | 镜像管理| images_modelview	|  images  |
+| notebook管理| notebook_modelview|   notebook |
+| 数据开发任务流管理| etl_pipeline_modelview|   etl_pipeline |
+| 数据开发任务管理| etl_task_modelview|   etl_task |
 | job模板管理| job_template_modelview|  job_template  |
-| pipeline管咯| pipeline_modelview|  pipeline  |
-| task管理| task_modelview|  task  |
+| 训练pipeline管理| pipeline_modelview|  pipeline  |
+| 训练task管理| task_modelview|  task  |
 | 定时调度实例管理| runhistory_modelview|  runhistory  |
 | workflow管理| workflow_modelview|  workflow  |
 | tfjob管理| tfjob_modelview|  tfjob  |
 | xgbjob管理| xgbjob_modelview| xgbjob   |
 | pytorchjob管理| pytorchjob_modelview|  pytorchjob  |
-| 训练模型管理| training_model_modelview|  model  |
 | 内部服务管理| service_modelview|  service  |
-| notebook管理| notebook_modelview|   notebook |
-| docker构建管理| docker_modelview|   docker |
+| 训练模型管理| training_model_modelview|  model  |
 | 推理服务管理| inferenceservice_modelview|   inferenceservice |
 
 	
@@ -91,17 +142,6 @@ list(GET)
 }
 ```
 
-
-# 非CURD接口
-| 接口 |  说明 |
-| :--- | :--- | :--- |
-| POST：/task_modelview/api/debug/<task_id>|task启动debug容器，响应重定向|
-| POST：/pipeline_modelview/api/run_pipeline/<pipeline_id>|上传并运行pipeline，响应重定向|
-| POST：/pipeline_modelview/api/copy_pipeline/<pipeline_id>|复制pipeline和下面的task，响应新pipeline的json|
-| POST：/notebook_modelview/api/reset/<notebook_id>|重置notebook，响应200，空结果|	
-| POST：/service_modelview/api/deploy/<service_id>|部署内网k8s 服务，响应重定向|
-| POST：/inferenceservice_modelview/deploy/prod/<service_id> | service_id为推理服务的id |
-	
 # header
 所有api操作header
 ```
