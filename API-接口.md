@@ -12,13 +12,15 @@
             {
                 "name": '$name',
                 "title": '导航中文名',
-                "isMenu": true,
+                "isMenu": true,          # 是否是父菜单
+                "isExpand": True,        # 是否自动展开此层菜单
+                "disable": True,         # 是否禁用此菜单    
                 "children": [
                     {
                         "name": '$name',
                         "title": '导航中文名',
-                        "icon": '$svg',
-                        "menu_type": "api",
+                        "icon": '$svg',           # svg图标源码
+                        "menu_type": "api",       # 菜单类型    支持api(下方的标准api协议)/innerRoute(前端自定处理)/out_link(跳转到其他平台的链接)/iframe(嵌入其他页面)
                         "url": "/xx_modelview/api"
                     },
                     {
