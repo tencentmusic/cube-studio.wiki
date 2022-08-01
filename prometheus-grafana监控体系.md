@@ -399,26 +399,6 @@ username为rtx名，密码可以不配置。
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/20200421231703764.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L2x1YW5wZW5nODI1NDg1Njk3,size_16,color_FFFFFF,t_70)
 
 
-# 其他监控工具
-**zabbix**
-
-![在这里插入图片描述](https://img-blog.csdnimg.cn/20200421231853167.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L2x1YW5wZW5nODI1NDg1Njk3,size_16,color_FFFFFF,t_70)
-部署mysql：
-```
-docker run --name mysql-server -it --restart=always -e MYSQL_DATABASE=" zabbix" -e MYSQL_USER="root" -e MYSQL_PASSWORD="123456" -e MYSQL_ROOT_PASSWORD="123456" -d mysql:5.6 --character-set-server=utf8 -collation-server=utf8_bin
-```
- 部署zabbix server：
-```
-docker run --name zabbix-server-mysql -it --restart=always -e DB_SERVER_HOST="mysql-server" -e MYSQL_DATABASE="zabbix" -e MYSQL_USER=" root" -e MYSQL_PASSWORD="123456" -e MYSQL_ROOT_PASSWORD="123456" --link mysql-server:mysql -p 10051:10051 -d zabbix/zabbix-server-mysql:latest
-```
- 部署zabbix web：
-```
-docker run --name zabbix-web-nginx-mysql -it --restart=always -e DB_SERVER_HOST="mysql-server" -e MYSQL_DATABASE="zabbix" -e MYSQL_USER=" root" -e MYSQL_PASSWORD="123456" -e MYSQL_ROOT_PASSWORD="123456" --link mysql-server:mysql --link zabbix-server-mysql:zabbix-server -p 8080:80 -d zabbix/zabbix-web-nginx-mysql:latest
-
-```
-
-**open-falcon**![在这里插入图片描述](https://img-blog.csdnimg.cn/20200421231914332.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L2x1YW5wZW5nODI1NDg1Njk3,size_16,color_FFFFFF,t_70)
-
 # kubernetes其他监控方案
 
 1、Heapster + InfluxDB + Grafana
