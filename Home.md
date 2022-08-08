@@ -85,7 +85,7 @@
 
 # 4. 、开源改造
 
-* [4.1 、平台开发：fab python开发框架](https://github.com/tencentmusic/cube-studio/wiki/fab-python%E5%BC%80%E5%8F%91%E6%A1%86%E6%9E%B6)
+* [4.1 、平台开发：fab python开发框架](https://github.com/tencentmusic/cube-studio/wiki/fab-python-%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91%E6%A1%86%E6%9E%B6)
 
 * [4.2 、平台开发：代码结构简介](https://github.com/tencentmusic/cube-studio/wiki/%E4%BB%A3%E7%A0%81%E7%BB%93%E6%9E%84%E7%AE%80%E4%BB%8B)
 
