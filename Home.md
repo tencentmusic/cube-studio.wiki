@@ -93,8 +93,10 @@
 
 * [4.4 、平台开发：登录 推送功能添加](https://github.com/tencentmusic/cube-studio/wiki/%E7%99%BB%E5%BD%95-%E6%8E%A8%E9%80%81%E5%8A%9F%E8%83%BD%E6%B7%BB%E5%8A%A0)
 
-* [4.5 、平台开发：api接口](https://github.com/tencentmusic/cube-studio/wiki/API-%E6%8E%A5%E5%8F%A3)
+* [4.5、新增页面](https://github.com/tencentmusic/cube-studio/wiki/%E6%B7%BB%E5%8A%A0%E6%96%B0%E9%A1%B5%E9%9D%A2)
 
-* [4.6 、算法开发：开发算法模板](https://github.com/tencentmusic/cube-studio/wiki/%E5%BC%80%E5%8F%91%E7%AE%97%E6%B3%95%E6%A8%A1%E6%9D%BF)
+* [4.6 、平台开发：api接口](https://github.com/tencentmusic/cube-studio/wiki/API-%E6%8E%A5%E5%8F%A3)
+
+* [4.7 、算法开发：开发算法模板](https://github.com/tencentmusic/cube-studio/wiki/%E5%BC%80%E5%8F%91%E7%AE%97%E6%B3%95%E6%A8%A1%E6%9D%BF)
 
 # [5. 、共建指南](https://github.com/tencentmusic/cube-studio/wiki/%E5%85%B1%E5%BB%BA%E6%8C%87%E5%8D%97)
