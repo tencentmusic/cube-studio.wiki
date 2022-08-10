@@ -52,7 +52,9 @@
 
  - jupyter支持链接spark，支持spark任务模板
 
- - 数据集管理，特征管理，标注系统的支持
+ - 特征平台，标注系统的支持
+
+ - 数据ETL pipeline对接开源调度平台airflow/azkaban/argo等
 
  - kubeflow-pipeline依赖去除
 
