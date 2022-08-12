@@ -27,7 +27,7 @@ cat /etc/docker/daemon.json
 
 # 2、将机器加入k8s集群
 
-加入k8s集群后为机器添加标签
+加入k8s集群后为机器添加标签，标签只是用户管理和选择机型设备。
 ```
 gpu=true       用于表示 gpu设备
 gpu-type=V100  用于表示gpu型号，或者gpu-type=T4
@@ -37,6 +37,5 @@ service=true   用于推理
 notebook=true  用于开发
 ```
 添加标签以后，
-daemonset 	kube-system/nvidia-device-plugin-daemonset.会在机器上部署pod，用于scheduler识别改机器可用gpu算力
+daemonset 	kube-system/nvidia-device-plugin-daemonset.会在机器上部署pod，用于scheduler识别改机器可用gpu算力。
 daemonset 	monitoring/dcgm-exporter.会在机器上部署pod，用于监控gpu上的使用率
-
