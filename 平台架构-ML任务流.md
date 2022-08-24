@@ -2,7 +2,7 @@
 
 cube使用argo作为任务流workflow，为了能降低用户的学习成本，开发了一套拖拉拽的任务流拖拉拽的编排能力。并且在其中加入了很多分布式的任务模板。基本上的分布式框架都可以得到解决。各类的分布式框架在分布式任务加速中也有介绍。
 
-![image](https://user-images.githubusercontent.com/20157705/179650484-94659daf-b50b-47a8-8f23-24c77f88fe01.png)
+![image](https://user-images.githubusercontent.com/20157705/186420353-d027f922-a4c4-4010-a6b9-68e053a322ba.png)
 
 
 # 模板变量
