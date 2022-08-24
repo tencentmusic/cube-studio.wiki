@@ -33,7 +33,7 @@ execution_date=eta.strftime('%Y-%m-%d %H:%M:%S')    字符串， 实例的周期
 
 通过notebook我们可以进行代码的编辑，通过镜像调试，我们可以构建自己的镜像。然后就可以编排pipeline了。pipeline运行前需要独立运行调试单个task，所以cube添加单task独立调试的功能。
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/0120a7850ffa406591e2f73e6f0ade4a.png?x-oss-process=image/watermark,type_d3F5LXplbmhlaQ,shadow_50,text_Q1NETiBA6IW-6K6v5pWw5o2u5p625p6E5biI,size_20,color_FFFFFF,t_70,g_se,x_16)
+![image](https://user-images.githubusercontent.com/20157705/186420677-e55d24ac-d6ec-4f2b-865c-6fedbdd3c7c8.png)
 
 每个task都可以独立的debug和独立的运行。这样就不用每次都运行整体pipelie才能进行调试。并且对于分布式任务的task，cube在模板中借用stern实现了多个容器log聚合查看。这样就不用每个worker的日志都单独去看了。
 
