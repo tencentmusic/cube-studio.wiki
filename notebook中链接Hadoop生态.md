@@ -7,6 +7,9 @@
 | Flink | 1.15.1 | pyFlink |
 | Python | 3.8.12 | notebook:jupyter-ubuntu-cpu-base 自带版本 |
 
+本教程提供两种方法，分别是第二章节的"基于已有镜像手动安装Hadoop生态"和第三章节的"基于Dockerfile实现"。
+读者可按照顺序进行操作，也可直接基于已有镜像去快速体验自带的examples。
+
 ## 二、基于已有镜像手动安装Hadoop生态
 ### 1.1 启动基础容器
 基于ccr.ccs.tencentyun.com/cube-studio/notebook:jupyter-ubuntu-cpu-base镜像启动JupyterLab。
@@ -272,7 +275,7 @@ $ vi maven/conf/settings.xml
 # <mirrors>内添加如下内容
 ```
 ```xml
-		<!-- 华为云镜像 -->
+    <!-- 华为云镜像 -->
     <mirror>
         <id>huaweimaven</id>
         <name>huawei maven</name>
