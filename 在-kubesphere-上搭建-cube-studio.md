@@ -1,7 +1,5 @@
 
- 
-
-## 搭建 kubesphere 
+ ## 搭建 kubesphere 
 
 > 注意：机器最低规格为：8C16G ；kubectl 版本要1.24 ；之前安装过 KS 要提前清理下环境。
 
@@ -52,54 +50,7 @@
    
    ```
    
-
-### 部署注意事项
-
-#### 注意 kubectl 版本是否是最新的
-
-Kubectl 版本太低可能会导致部署 CRD 会报错，导致 istio-system 下面的 svc 创建不成功
-
-```shell
-customresourcedefinition.apiextensions.k8s.io/applications.app.k8s.io condition met
-error: json: cannot unmarshal object into Go struct field Kustomization.patchesStrategicMerge of type patch.StrategicMerge
-error: rawResources failed to read Resources: Load from path ../../base failed: '../../base' must be a file (got d='/home/zjlab/zyg/cube-studio-master/install/kubernetes/kubeflow/train-operator/manifests/base')
-```
-
-Kubesphere 的 kubectl 默认在 `/usr/local/bin/kubectl` 目录下面，cube-studio 的 kubectl 默认在 `/usr/bin` 下面
-
-```shell
-cp /usr/bin/kubectl /usr/local/bin/
-```
-
-
-
-#### mysql  遇到的坑
-
-*  标签未打成功
-
-查看node标签
-
-```shell
-kubectl get nodes --show-labels
-```
-
-发现如果没有  mysql=true 标签，重新执行打标签命令
-
-```shell
-kubectl label node $node train=true cpu=true notebook=true service=true org=public istio=true knative=true kubeflow=true kubeflow-dashboard=true mysql=true redis=true monitoring=true logging=true --overwrite
-```
-
-* 手动拉取 busybox
-
-如果  mysql 报错：
-
-```shell
-Warning Failed 34s kubelet Failed to pull image "busybox": rpc error: code = Unknown desc = Error response from daemon: Head "https://registry-1.docker.io/v2/library/busybox/manifests/latest": unauthorized: incorrect username or password
-```
-
-需要  docker login ，然后`docker pull busybox ` 手动拉取
-
-* PV 雨 PVC 未绑定
+* PV 与 PVC 未绑定
 
 `kubectl get pv infra-mysql-pv`  查看PV状态，如果未绑定添加 `storageClassName: local`等字段
 
@@ -113,83 +64,6 @@ claimRef:
     namespace: infra
 storageClassName: local
 ```
-
-* 重启 mysql
-
-`kubectl edit  deploy -n infra mysql` 设置 replicas=0
-
-然后清理 `/data/k8s/infra/mysql` 残余数据
-
-最后  replicas=1 坐等 infra 命名空间下面的 pod 都 running
-
-
-
-#### notebook 遇到的坑
-
-* notebook 无法运行，需要清空 kubeconfig
-
-kubectl edit configmap kubernetes-config -n infra
-
-kubectl edit configmap kubernetes-config -n pipelinekubectl edit configmap kubernetes-config -n katib
-
-
-
-## 使用 cube-studio
-
-
-
-### 快速使用
-
-* 添加项目分组，不要把用户都放在  public 项目组里面，会有问题。
-
-  ![image-20220824154753135](https://zhuyaguang-1308110266.cos.ap-shanghai.myqcloud.com/img/image-20220824154753135.png)
-
-* 添加模版分类 
-
-  ![image-20220903145320312](https://zhuyaguang-1308110266.cos.ap-shanghai.myqcloud.com/img/image-20220903145320312.png)
-
-* 添加仓库
-
-  ![image-20220903145421237](https://zhuyaguang-1308110266.cos.ap-shanghai.myqcloud.com/img/image-20220903145421237.png)
-
-如果是拉取 docker hub 上面的镜像的话，训练---仓库---hubsecret，修改你的 dockerhub 的用户名和密码
-
-如果是拉取 Harbor 镜像，新建一个仓库，填写 Harbor 服务器域名或者 IP 和用户名密码
-
-* 镜像管理，创建你的 任务 镜像
-
-  ![image-20220903145533135](https://zhuyaguang-1308110266.cos.ap-shanghai.myqcloud.com/img/image-20220903145533135.png)
-
-设置镜像的仓库，完全名称并带上版本号。
-
-你的镜像可以在开发环境上打好，然后上传到 Harbor 上。
-
-* 添加 任务模版 
-
-  ![image-20220903145645393](https://zhuyaguang-1308110266.cos.ap-shanghai.myqcloud.com/img/image-20220903145645393.png)
-
-填写镜像，任务名称，启动命令
-
-* 创建任务流
-
-  ![image-20220903145918835](https://zhuyaguang-1308110266.cos.ap-shanghai.myqcloud.com/img/image-20220903145918835.png)
-
-* 部署服务上线
-
-  1. 提前构建一个 web app 的镜像，可以对外暴露 http rest 接口
-  2. 使用 官方的 模型服务化-deploy-service 模版
-
-  ![image-20220903150604506](https://zhuyaguang-1308110266.cos.ap-shanghai.myqcloud.com/img/image-20220903150604506.png)
-
-  3. 填写 服务类型为 serving ，镜像和暴露的端口号。
-
-      ![image-20220903151221785](https://zhuyaguang-1308110266.cos.ap-shanghai.myqcloud.com/img/image-20220903151221785.png)
-
-     4. 运行任务流，部署生产，部署生产，平台会生成一个 `EXTERNAL-IP` 对外暴露服务，即可通过 IP 栏地址进行访问服务。
-
-        ![image-20220903151636034](https://zhuyaguang-1308110266.cos.ap-shanghai.myqcloud.com/img/image-20220903151636034.png)
-
-
 
 ### 使用 GPU
 
@@ -222,10 +96,4 @@ kubectl label node worker-1 gpu=true gpu-type=V100 --overwrite
 [x509: cannot validate certificate for 10.30.0.163 because it doesn't contain any IP SANs](https://blog.csdn.net/min19900718/article/details/87920254)
 
 最后 Docker login $harborIP，就可以 docker pull 拉取服务。
-
-
-
-## 参考文档
-
-* [腾讯音乐栾鹏：cube-studio开源一站式云原生机器学习平台](https://mp.weixin.qq.com/s/6uaUFS01W2lxnM-SU4PsfQ)
 
