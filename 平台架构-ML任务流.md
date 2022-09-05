@@ -29,7 +29,7 @@ execution_date=eta.strftime('%Y-%m-%d %H:%M:%S')    字符串， 实例的周期
 {{execution_date}}
 ```
 
-# 单task调试
+# 单个task调试
 
 通过notebook我们可以进行代码的编辑，通过镜像调试，我们可以构建自己的镜像。然后就可以编排pipeline了。pipeline运行前需要独立运行调试单个task，所以cube添加单task独立调试的功能。
 
@@ -38,6 +38,14 @@ execution_date=eta.strftime('%Y-%m-%d %H:%M:%S')    字符串， 实例的周期
 每个task都可以独立的debug和独立的运行。这样就不用每次都运行整体pipelie才能进行调试。并且对于分布式任务的task，cube在模板中借用stern实现了多个容器log聚合查看。这样就不用每个worker的日志都单独去看了。
 
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/f2c0876e35a1486a8e405ac91814cb2e.png?x-oss-process=image/watermark,type_d3F5LXplbmhlaQ,shadow_50,text_Q1NETiBA6IW-6K6v5pWw5o2u5p625p6E5biI,size_20,color_FFFFFF,t_70,g_se,x_16)
+
+单个任务为分布式任务：
+
+往往某个任务需要是分布式任务，所以需要启动分布式任务，云原生分布式任务需要k8s 对应的operator。分布式算法的模板的实现方法，主要在模板中实现launcher，创建对应分布式任务的job yaml，提交到k8s，对应的job operator创建每个worker的pod和service，然后运行业务代码。launcher端启动stern组件，监听该分布式任务的所有pod的日志，进行输出，这样就可以在当前任务中查看到所有worker的日志。
+
+![image](https://user-images.githubusercontent.com/20157705/188454744-beacce14-c655-479b-bb22-38983e84e59b.png)
+
+
 并且每个任务启动后都可以看到相应的资源情况，这样可以边调试边配置资源的申请量，在gpu上也可以及时知道是否还有优化的空间，目前任务的主要瓶颈在哪里。这样能更加直观的确定优化的方向。
 
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/fc6f877730614b3390e141c75be1b148.png?x-oss-process=image/watermark,type_d3F5LXplbmhlaQ,shadow_50,text_Q1NETiBA6IW-6K6v5pWw5o2u5p625p6E5biI,size_20,color_FFFFFF,t_70,g_se,x_16)
