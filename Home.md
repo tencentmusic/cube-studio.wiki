@@ -113,4 +113,4 @@
 
 * [4.7 、算法开发：开发算法模板](https://github.com/tencentmusic/cube-studio/wiki/%E5%BC%80%E5%8F%91%E7%AE%97%E6%B3%95%E6%A8%A1%E6%9D%BF)
 
-# [5. 、共建指南](https://github.com/tencentmusic/cube-studio/wiki/open_source)
+# [5. 、共建指南](https://github.com/tencentmusic/cube-studio/blob/master/CONTRIBUTING.md)
