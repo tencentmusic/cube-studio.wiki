@@ -10,12 +10,6 @@
   curl -sfL https://get-kk.kubesphere.io | VERSION=v2.2.1 sh -
   ```
 
-*  如果机器上之前安装过 KubeSphere 或者 KubeSphere 版本太高 ， 先卸载 KubeSphere，k8s 版本太高有问题，[会导致部分 CRD 不能安装](https://github.com/tencentmusic/cube-studio/issues/47)
-
-  ```shell
-  ./kk delete cluster
-  ```
-
 * 清理 kubeconfig，不然会导致其他 node 节点 无法使用 kubectl
 
   ```shell
@@ -76,8 +70,6 @@ storageClassName: local
 ```
 kubectl label node worker-1 gpu=true gpu-type=V100 --overwrite
 ```
-
-
 
 ### 安装 Harbor 并配置证书
 
