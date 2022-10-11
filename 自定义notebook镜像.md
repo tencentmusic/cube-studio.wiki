@@ -1,7 +1,9 @@
 # notebook重启问题
 
 关于续期：因为对gpu的占用方式为独占方式，所以对于gpu notebook会定时清理，需要按时续期。
+
 关于清理：可以通过删除config.py中的delete_notebook定时任务，关闭掉定时清理notebook
+
 关于环境：重启后会自动执行/mnt/$USERNAME/init.sh脚本，所以可以将环境写入此脚本，重启后自动安装环境，否则就需要打包到镜像或者离线anaconda文件
 
 # 构建notebook镜像
