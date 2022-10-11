@@ -29,7 +29,7 @@ NOTEBOOK_IMAGES=[
     ['ccr.ccs.tencentyun.com/cube-studio/notebook:jupyter-ubuntu-deeplearning', 'jupyter（deeplearning）'],
 ]
 ```
-## 方法1，直接commit容器
+## 方法2，直接commit容器
 
 也可以直接run一个容器，然后安装插件后将容器commmit成镜像。
 ```
