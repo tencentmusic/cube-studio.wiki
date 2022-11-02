@@ -5,15 +5,9 @@
 # 框架由来
 现在对每位开发者全栈能力要求越要越强烈。团队里经常会产出一些工具优化工作效率，工具共享逐步形成管理端控制台，就开始需要有前后端能力介入。此时就要求开发者具有管理控制台的开发能力，而这些控制台大部分又是CURD的基本操作。本开源项目采用fab python框架，部署及生成前后端代码，能够款速部署自己的前后端应用。
 
-目前基于fab的框架开源项目有很多：airflow、superset都是典型的案例
+目前基于fab的框架开源项目有很多：airflow、superset都是典型的案例，本项目在开源fab基础上改造为前后端分离模式
 
-> 目前改造版已经开源到： [https://github.com/tencentmusic/fab](https://github.com/tencentmusic/fab)
-
-# 快速搭建控制台
-先来搭建一个看看效果。
-![在这里插入图片描述](https://img-blog.csdnimg.cn/349e11a3abf947c3b3b79a1745557b24.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L2x1YW5wZW5nODI1NDg1Njk3,size_16,color_FFFFFF,t_70)
-
-环境准备：
+# 环境准备：
 
  - 在本地安装docker，docker-compose环境。
  - 你需要有一个mysql数据库，如果没有可以自己部署一个，并创建一个名为myapp的db。
@@ -28,30 +22,25 @@ docker run -p 3306:3306 --restart always --name mysql -e MYSQL_ROOT_PASSWORD=adm
 CREATE DATABASE IF NOT EXISTS myapp DEFAULT CHARACTER SET utf8 DEFAULT COLLATE utf8_general_ci;
 ```
 
+# 启动
 
-下面就可以来安装了。
+```
+cd install/docker/
+# docker-compose.yml 文件中可以修改redis mysql的配置
+docker-compose up 就可以启动了
+然后http://127.0.0.1:80/就可以访问了
+```
 
-1、将install/docker/docker-compose.yml文件中STAGE环境变量设置为'init'，然后启动服务docker-compose up， 启动后，会执行entrypoint.sh文件，进行数据库初始化，构建对应的表，添加对应的初始化数据记录。
+# 用户和权限
 
-2、将install/docker/docker-compose.yml文件中STAGE环境变量设置为'dev'，然后启动服务docker-compose up， 启动后，会自动启动前后端。就可以通过http://127.0.0.1:80/打开页面了
-
-![在这里插入图片描述](https://img-blog.csdnimg.cn/51430b0b23ee4f73b3b26766fbc06688.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L2x1YW5wZW5nODI1NDg1Njk3,size_16,color_FFFFFF,t_70)
-
-
-
-系统自带了model（数据库表记录）的增删改查接口和页面。所以用户需要做的就只有定义和注册model表结构了。
-
-
-
-# oa登录
+## oa登录
 多用户认证授权的相关逻辑在security.py中，开源版本默认为账号密码登录，若想添加oa认证，可以在MyCustomRemoteUserView中添加对应的函数，并且已添加api访问版的oa认证。用户打开页面时会自动发起oa认证，并自动注册用户，创建和用户同名的角色。 如果你需要修改oa认证，可以修改login函数。用户登录后在个人页面都会有一个秘钥，这个秘钥是用来在api访问时进行认证的。
 
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/f843eca7d477428ea0aca57e06313d59.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L2x1YW5wZW5nODI1NDg1Njk3,size_16,color_FFFFFF,t_70)
 
-
 平台难免会继续向其他三方平台提供api接入能力，只需要其他平台在http访问时的header中提供这个字段，就能正常识别三方平台是哪个用户。后面的授权工作就和web访问相同了。
 
-# 权限管理
+## 权限管理
 登录后还需要进行授权，fab使用rbac进行权限管理。即用户可以绑定不同的角色，角色可以绑定不同的权限。这样用户就具有了指定的权限。
 
 ## 用户层：
@@ -62,7 +51,7 @@ CREATE DATABASE IF NOT EXISTS myapp DEFAULT CHARACTER SET utf8 DEFAULT COLLATE u
 
 你可以手动添加各种形式的角色，可以是项目组，可以是组织架构，可以是一类用户...
 
-# 权限层：
+## 权限层：
 权限层包含两部分，视图菜单view/menu和权限类型Base Permissions。即在哪些对象上具有哪些权限，比如在table1上具有add权限，在menu1上具有click权限。
 
 在代码中一般view/menu对应class，Base Permissions对应function。所以视图菜单和权限类型两者之间并不是可以随意绑定的，就像并不是所有的class都有所有的function一样。 系统自带的视图权限可以在web界面上查看。主要是某些菜单的点击权限，某些model(table)的增删改查权限，某些函数的执行权限。
@@ -83,6 +72,9 @@ def list(self):
 建议基于/view/base.py中MyappModelView来编写api接口，所有的接口都默认添加了权限注册
 
 # 添加自己的页面和接口
+
+系统自带了model（数据库表记录）的增删改查接口和页面。所以用户需要做的就只有定义和注册model表结构了。
+
 ## 1、仅添加菜单链接
 ```
 appbuilder.add_link(
