@@ -75,20 +75,10 @@ def list(self):
 
 系统自带了model（数据库表记录）的增删改查接口和页面。所以用户需要做的就只有定义和注册model表结构了。
 
-## 1、仅添加菜单链接
-```
-appbuilder.add_link(
-    name="link1",                # 名称，对应视图权限名称
-    label=_("link1"),            # web显示名称
-    href="http://www.baidu.com", # 链接地址
-    category_icon="fa-flask",    # 所在主菜单的图标
-    icon="fa-flask",             # 当前子菜单的图表
-    category="menu1",            # 主菜单的名称
-    category_label=__("menu1")   # 主菜单的web显示名称
-    ) 
-```
+## 1、仅添加菜单链接(在home.py中menu接口中添加)
 
-## 2、添加CURD前端界面和后端接口
+
+## 2、同时添加CURD前端界面和后端接口
 需要先定义model（表结构），再定义接口视图类，这样就会自动生成前后端代码，最后添加链接到菜单中
 ```
 # 定义model
@@ -103,7 +93,6 @@ class Model2(Model):
 # 定义数据表视图
 class Model2_ModelView(MyappModelView):
     datamodel = SQLAInterface(Model2)
-
 
 appbuilder.add_view(
     baseview=Model2_ModelView,
