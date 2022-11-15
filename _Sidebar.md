@@ -1,3 +1,3 @@
-### 学习、部署使用、开源建设 欢迎来撩
+### aihub 应用市场，火热上线，开源招募
 
 <img border="0"  src="https://luanpeng.oss-cn-qingdao.aliyuncs.com/csdn/ad1.jpg" />
