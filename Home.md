@@ -103,7 +103,7 @@
 
 * [4.2 、平台开发：代码结构简介](https://github.com/tencentmusic/cube-studio/wiki/%E4%BB%A3%E7%A0%81%E7%BB%93%E6%9E%84%E7%AE%80%E4%BB%8B)
 
-* [4.3 、平台开发：前后端本地启动调试](https://github.com/tencentmusic/cube-studio/wiki/%E5%89%8D%E5%90%8E%E7%AB%AF%E6%9C%AC%E5%9C%B0%E5%90%AF%E5%8A%A8%E8%B0%83%E8%AF%95)
+* [4.3 、平台开发：前后端本地启动调试](https://github.com/tencentmusic/cube-studio/tree/master/install/docker)
 
 * [4.4 、平台开发：登录 推送功能添加](https://github.com/tencentmusic/cube-studio/wiki/%E7%99%BB%E5%BD%95-%E6%8E%A8%E9%80%81%E5%8A%9F%E8%83%BD%E6%B7%BB%E5%8A%A0)
 
