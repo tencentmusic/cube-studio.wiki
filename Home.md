@@ -1,5 +1,7 @@
 <img width="1437" alt="image" src="https://user-images.githubusercontent.com/20157705/182564530-2c965f5f-407d-4baa-8772-73cb2645901b.png">
 
+# [0 、视频教程](https://github.com/tencentmusic/cube-studio/wiki/%E8%A7%86%E9%A2%91%E6%95%99%E7%A8%8B)
+
 # 1 、项目简介
 
 * [1.1 、平台简介](https://github.com/tencentmusic/cube-studio/wiki/%E9%A1%B9%E7%9B%AE%E7%AE%80%E4%BB%8B)
