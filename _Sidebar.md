@@ -1,3 +1,3 @@
-### aihub 应用市场，火热上线，开源招募
+### 部署，咨询，共建，欢迎来撩
 
-<img border="0"  src="https://luanpeng.oss-cn-qingdao.aliyuncs.com/csdn/ad1.jpg" />
+<img border="0" width="20%" src="https://luanpeng.oss-cn-qingdao.aliyuncs.com/github/wechat.jpg" />
