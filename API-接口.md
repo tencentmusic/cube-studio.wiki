@@ -149,9 +149,12 @@ list(GET)
 ```
     headers = {
       'Content-Type': 'application/json',
-      'Authorization': '$rtx'
+      'Authorization': '$rtx|$token'
     }
 ```
+每个人的token获取方式
+<img width="1645" alt="image" src="https://user-images.githubusercontent.com/20157705/211230766-583953fa-cf2a-4b10-bf4c-16e87fbcc1ee.png">
+
 	
 # list get接口参数传递
 ```
