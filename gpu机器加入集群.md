@@ -44,12 +44,41 @@ daemonset 	kube-system/nvidia-device-plugin.会在机器上部署pod，用于sch
 
 daemonset 	kube-system/vgpu-nvidia-device-plugin,会在gpu上虚拟化多张卡，在plugin中不同的虚拟化方式，有可能会占用的方式不同。此处使用的虚拟化方式不影响调用方式
 
-# 4、部署k8s监控组件
+# 4、检查k8s机器 可占用gpu资源。
+
+kubectl get node -o yaml
+
+```
+status:
+  capacity:
+    cpu: '20'
+    ephemeral-storage: 51473868Ki
+    hugepages-1Gi: '0'
+    hugepages-2Mi: '0'
+    memory: 81846828Ki
+    nvidia.com/gpu: '1'
+    pods: '61'
+    tencent.com/vcuda-core: '0'
+    tencent.com/vcuda-memory: '0'
+  allocatable:
+    cpu: 19500m
+    ephemeral-storage: '47438316671'
+    hugepages-1Gi: '0'
+    hugepages-2Mi: '0'
+    memory: 74992172Ki
+    nvidia.com/gpu: '1'
+    pods: '61'
+    tencent.com/vcuda-core: '0'
+    tencent.com/vcuda-memory: '0'
+```
+如果不存在可占用gpu，那可能是因为机器上非k8s之外存在占用。需要先关停机器上的gpu占用进程，然后重启kubelet。 rancher重启kubelet的方法是 docker restart kubelet
+
+# 5、部署k8s监控组件
 daemonset 	monitoring/dcgm-exporter.会在机器上部署pod，用于监控gpu上的使用率
 
 ServiceMonitor 	monitoring/dcgm-exporter-sm.用户暴露gpu指标给prometheus
 
-# 5、调度占用gpu
+# 6、调度占用gpu
 直接写占用卡数目，对于异构gpu环境，也可以选择占用的卡型。比如1(T4),2(V100),1(VGPU)
 
 # 6、基于gpu利用率进行弹性伸缩
