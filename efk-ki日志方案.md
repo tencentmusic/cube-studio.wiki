@@ -1,6 +1,6 @@
 # 整体方案
 
-![image-20230217141850474](/Users/zhanghao/Library/Application Support/typora-user-images/image-20230217141850474.png)
+<img width="1969" alt="image" src="https://user-images.githubusercontent.com/30716185/219571683-6dc9f335-2069-4956-9c54-220596dc9b11.png">
 
 
 
