@@ -81,14 +81,13 @@ if [ `kubectl get node|grep -v NAME|wc -l` -gt 2 ];then
   kubectl wait daemonset/alluxio-fuse --for=jsonpath='{.status.numberReady}'=3  --timeout=600s -n infra
   # 修改kubeflow挂载alluxio目录,需要等待alluxio-fuse就绪等候主机挂载上/data/k8s目录
   while true;do
-    if [ `df -h|grep alluxio-fuse|wc -l` == 1 ];then
+    if [ `df -h|grep alluxio-fuse|wc -l` == 3 ];then
       for node in $1;do
         ssh root@${node} rm -rvf /data/k8s/kubeflow/pipeline
         ssh root@${node} mkdir -pv /data/k8s/kubeflow
         ssh root@${node} ln -s /data/alluxio /data/k8s/kubeflow/pipeline
       done
-      mkdir -pv  /data/k8s/kubeflow/pipeline/{workspace,archives,publish-data}
-      touch /data/k8s/kubeflow/pipeline/publish-data/1.txt
+      mkdir -pv  /data/k8s/kubeflow/pipeline/{workspace,archives}
       break
     else
       echo "alluxio-fuse is not mount ready"
