@@ -39,6 +39,10 @@
 
 * [1.7、在 kubesphere 上搭建 cube studio](https://github.com/tencentmusic/cube-studio/wiki/%E5%9C%A8-kubesphere-%E4%B8%8A%E6%90%AD%E5%BB%BA-cube-studio)
 
+* [1.8、alluxio分布式存储部署](https://github.com/tencentmusic/cube-studio/wiki/alluxio%E5%88%86%E5%B8%83%E5%BC%8F%E5%AD%98%E5%82%A8%E9%83%A8%E7%BD%B2)
+
+* [1.9、efk ki日志方案](https://github.com/tencentmusic/cube-studio/wiki/efk-ki%E6%97%A5%E5%BF%97%E6%96%B9%E6%A1%88)
+
 # 2、平台使用简介
 
 * [2.1 、平台用户使用指南](https://github.com/tencentmusic/cube-studio/wiki/%E6%96%B0%E4%BA%BA%E7%94%A8%E6%88%B7%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97)
