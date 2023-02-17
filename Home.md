@@ -117,7 +117,7 @@
 
 # 5. 、共建指南
 
-* [5.1 、开发中功能](https://github.com/tencentmusic/cube-studio/blob/master/CONTRIBUTING.md)
+* [5.1 、2023年规划](https://github.com/tencentmusic/cube-studio/blob/master/CONTRIBUTING.md)
 
 * [5.2 、AIhub应用开发](https://github.com/tencentmusic/cube-studio/tree/master/aihub/deep-learning)
  
