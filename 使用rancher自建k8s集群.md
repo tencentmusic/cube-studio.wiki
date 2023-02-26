@@ -53,7 +53,11 @@ reset_docker.sh 是为了在机器从rancher集群踢出以后，把rancher环�
 # 需要拉取镜像
 python3 all_image.py > pull_rancher_images.sh
 sh pull_rancher_images.sh
-
+# 配置下防火墙
+iptables -P FORWARD ACCEPT
+iptables -P INPUT ACCEPT
+iptables -P OUTPUT ACCEPT
+# 部署rancher
 export RANCHER_CONTAINER_TAG=v2.5.2
 sudo docker run -d --privileged --restart=unless-stopped -p 443:443 --privileged --name=myrancher -e AUDIT_LEVEL=3 rancher/rancher:$RANCHER_CONTAINER_TAG
 ```
