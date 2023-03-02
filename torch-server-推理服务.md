@@ -27,7 +27,16 @@ Cuda 10.1, 10.2, 11.1
 
 **一定要导出完整的模型，包括模型结构和模型参数**
 
+
 ```
+# 保存加载模型权重
+# torch.save(model.state_dict(), PATH)
+# model.load_state_dict(torch.load(PATH))
+
+# 保存完整模型
+torch.save(model, PATH)   
+model = torch.load(PATH)
+
 model.eval()   # 转为推理模式
 example_input = torch.rand(1,3,224,224)
 traced_model = torch.jit.trace(model, example_input)   # 序列优化
