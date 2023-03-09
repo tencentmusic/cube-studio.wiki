@@ -32,7 +32,7 @@ cat /etc/docker/daemon.json
 加入k8s集群后为机器添加标签，标签只是用户管理和选择机型设备。
 ```
 gpu=true       用于表示 gpu设备
-gpu-type=V100  用于表示gpu型号，或者gpu-type=T4
+gpu-type=V100  用于表示gpu型号，或者gpu-type=T4，或者gpu-type=VGPU
 
 train=true     用于训练
 service=true   用于推理
