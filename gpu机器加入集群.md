@@ -40,9 +40,12 @@ notebook=true  用于开发
 ```
 
 # 3、部署k8s gpu插件(vgpu)
+
+gpu/nvidia-device-plugin.yml
 daemonset 	kube-system/nvidia-device-plugin.会在机器上部署pod，用于scheduler识别改机器可用gpu算力。
 
-daemonset 	kube-system/vgpu-nvidia-device-plugin,会在gpu上虚拟化多张卡，在plugin中不同的虚拟化方式，有可能会占用的方式不同。此处使用的虚拟化方式不影响调用方式
+gpu/tke-gpu-manager.yaml
+daemonset 	kube-system/tke-gpu-manager,会在gpu上虚拟化多张卡，在plugin中不同的虚拟化方式，有可能会占用的方式不同。此处使用的虚拟化方式不影响调用方式
 
 # 4、检查k8s机器 可占用gpu资源。
 
