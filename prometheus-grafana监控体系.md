@@ -398,15 +398,3 @@ username为rtx名，密码可以不配置。
 因为支持更多的数据库，所以也就可以监控数据库中的数据。比如我们可以监控es中存储的日志，也可以监控mysql中的业务数据。例如下面是监控mysql中的数据指标。
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/20200421231703764.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L2x1YW5wZW5nODI1NDg1Njk3,size_16,color_FFFFFF,t_70)
 
-
-# kubernetes其他监控方案
-
-1、Heapster + InfluxDB + Grafana
-
-2、Cadvisor + InfluxDB + Grafana
-
-3、dashboard
-
-
-
-如果你的监控指标仅限于容器/机器内存cpu的使用，也可以直接在dashboard中配置内存cpu的使用情况。
