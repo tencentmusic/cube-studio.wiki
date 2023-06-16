@@ -94,7 +94,7 @@ action操作：
 | :--- | :--- | :--- |
 | 项目管理| project_modelview| project|
 | 项目成员管理| project_user_modelview| project_user |
-| hive库表管理| metadata_table_modelview |  metadata_table |
+| 离线库表管理| metadata_table_modelview |  metadata_table |
 | 指标管理| metadata_metric_modelview |  metadata_metric |
 | 维表管理| dimension_table_modelview |  dimension |
 | 数据集管理| dataset_modelview |  dataset |
@@ -109,13 +109,12 @@ action操作：
 | 训练task管理| task_modelview|  task  |
 | 定时调度实例管理| runhistory_modelview|  runhistory  |
 | workflow管理| workflow_modelview|  workflow  |
-| tfjob管理| tfjob_modelview|  tfjob  |
-| xgbjob管理| xgbjob_modelview| xgbjob   |
-| pytorchjob管理| pytorchjob_modelview|  pytorchjob  |
+| 超参搜索管理| nni_modelview|  nni  |
 | 内部服务管理| service_modelview|  service  |
 | 训练模型管理| training_model_modelview|  model  |
 | 推理服务管理| inferenceservice_modelview|   inferenceservice |
-
+| aihub管理| aihub_modelview|   aihub |
+| chat管理| chat_modelview|   chat |
 	
 # curd 请求参数和显示控制
 通过http://xx.xx.xx.xx/$view/api/_info 可以获取当前view 增删改查搜索接口中需要发送的参数，已经参数的描述
