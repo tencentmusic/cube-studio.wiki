@@ -103,8 +103,6 @@
 
 * [3.2 、自定义配置文件](https://github.com/tencentmusic/cube-studio/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6)
 
-* [3.3 、自定义notebook镜像](https://github.com/tencentmusic/cube-studio/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89notebook%E9%95%9C%E5%83%8F)
-
 * [3.4、运维指南](https://github.com/tencentmusic/cube-studio/wiki/%E8%BF%90%E7%BB%B4%E6%8C%87%E5%8D%97)
 
 # 4. 、共建指南
