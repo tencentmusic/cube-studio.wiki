@@ -40,12 +40,14 @@
 
 * [1.8 、gpu机器加入集群](https://github.com/tencentmusic/cube-studio/wiki/gpu%E6%9C%BA%E5%99%A8%E5%8A%A0%E5%85%A5%E9%9B%86%E7%BE%A4)
 
-* [1.9、alluxio分布式存储部署](https://github.com/tencentmusic/cube-studio/wiki/alluxio%E5%88%86%E5%B8%83%E5%BC%8F%E5%AD%98%E5%82%A8%E9%83%A8%E7%BD%B2)
+* [1.9、nfs分布式存储部署](https://github.com/tencentmusic/cube-studio/wiki/nfs%E5%88%86%E5%B8%83%E5%BC%8F%E5%AD%98%E5%82%A8)
 
-* [1.10、efk ki日志方案](https://github.com/tencentmusic/cube-studio/wiki/efk-ki%E6%97%A5%E5%BF%97%E6%96%B9%E6%A1%88)
+* [1.10、alluxio分布式存储部署](https://github.com/tencentmusic/cube-studio/wiki/alluxio%E5%88%86%E5%B8%83%E5%BC%8F%E5%AD%98%E5%82%A8%E9%83%A8%E7%BD%B2)
+
+* [1.11、efk ki日志方案](https://github.com/tencentmusic/cube-studio/wiki/efk-ki%E6%97%A5%E5%BF%97%E6%96%B9%E6%A1%88)
 
 
-* [1.11、在 kubesphere 上搭建 cube studio](https://github.com/tencentmusic/cube-studio/wiki/%E5%9C%A8-kubesphere-%E4%B8%8A%E6%90%AD%E5%BB%BA-cube-studio)
+* [1.12、在 kubesphere 上搭建 cube studio](https://github.com/tencentmusic/cube-studio/wiki/%E5%9C%A8-kubesphere-%E4%B8%8A%E6%90%AD%E5%BB%BA-cube-studio)
 
 # 2、平台使用简介
 
