@@ -25,8 +25,8 @@ rpm -ivh *.rpm --force --nodeps
 ```shell
 
 # 修改配置文件，增加下面这一行数据，指定的ip地址为客户端的地址
-# /data2/k8s 代表nfs server本地存储目录
-echo "/data2/k8s *(rw,no_root_squash,async)" >> /etc/exports
+# /data/nfs/ 代表nfs server本地存储目录
+echo "/data/nfs/ *(rw,no_root_squash,async)" >> /etc/exports
 
 # 加载配置文件
 exportfs -arv
@@ -38,7 +38,7 @@ systemctl start nfs-server.service
 #验证
 [root@nfs ~]# showmount -e localhost
 Export list for localhost:
-/data2/k8s                     *
+/data/nfs                     *
 ```
 
 ### nfs client配置
@@ -48,26 +48,25 @@ Export list for localhost:
 
 [root@node02 ~]# showmount -e 172.16.101.13
 Export list for 172.16.101.13:
-/data2/k8s      *
+/data/nfs      *
 
-#添加一行
-echo "172.16.101.13:/data2/k8s  /data/k8s   nfs   defaults  0  0" >> /etc/fstab
-#保存退出
-
+# 系统层面添加挂载添加一行，重启自动添加
+echo "172.16.101.13:/data/nfs  /data/nfs   nfs   defaults  0  0" >> /etc/fstab
 mount -a 
 
 # 或者使用命令行
-
-mount -t nfs 172.16.101.13:/data2/k8s /data2/k8s
+mount -t nfs 172.16.101.13:/data/nfs /data/nfs
 
 #验证
-df -h /data/k8s
+df -h /data/nfs
 
+# 软链到cube studio的目录
+mkdir -p /data/nfs/k8s
+ln -s /data/nfs/k8s /data/
 
 #输出 表示挂载成功
-[root@node02 ~]# df -h /data/k8s
+[root@node02 ~]# df -h /data/nfs
 Filesystem                Size  Used Avail Use% Mounted on
-172.16.101.13:/data2/k8s  3.5T  626M  3.5T   1% /data/k8s
+172.16.101.13:/data/nfs  3.5T  626M  3.5T   1% /data/k8s
 
 ```
-
