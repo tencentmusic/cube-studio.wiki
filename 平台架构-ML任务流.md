@@ -7,7 +7,7 @@ cube使用argo作为任务流workflow，为了能降低用户的学习成本，�
 
 # 模板变量
 
-有些任务希望在任务实例运行时在产生某些变量的值，目前平台支持一下模板变量
+有些任务希望在任务实例运行时在产生某些变量的值，目前平台支持以下模板变量
 ```
 creator=pipeline.created_by.username                字符串：pipeline的创建者
 datetime=datetime,                                  包 
