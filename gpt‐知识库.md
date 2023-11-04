@@ -7,7 +7,8 @@
 
 借用一张开源项目langchain_chatGLM的图来描述。
 
-![image](../img/image.31.png)
+![image 31](https://github.com/tencentmusic/cube-studio/assets/20157705/4f5cf499-6de5-4fc0-99c9-c71dbe3e23f9)
+
 
 向量知识库实现的过程：
 
@@ -43,7 +44,7 @@
 
 llama_index 对文档检索过程的抽象：
 
-![image](../img/2023-07-06_16-13-16.png)
+<img width="1076" alt="2023-07-06_16-13-16" src="https://github.com/tencentmusic/cube-studio/assets/20157705/6d73d64b-f64b-4062-a7a5-93c6c2fe0c41">
 
 在这个过程中，llama_index 主要提供了下面几个控制器来管理流程：
 
@@ -59,7 +60,7 @@ llama_index 对文档检索过程的抽象：
 
 提供的几种通用的索引方式：
 
-![image](../img/2023-07-06_16-14-31.png)
+<img width="1652" alt="2023-07-06_16-14-31" src="https://github.com/tencentmusic/cube-studio/assets/20157705/ebffdc3e-eab3-4cdc-b082-17641688945d">
 
 VectorIndex ：将文档拿去调用embedding API转为向量。然后输入query，将query转为向量进行向量搜索后，得到相关资料文档，用于给GPT回答问题。
 TableIndex ：提取子index的关键词。然后输入query，提取query的关键词，找出关键词匹配的子index。
@@ -67,7 +68,7 @@ TreeIndex ：构建时，让llm或者自定义模型摘要，让GPT决定哪n个
 
 TreeIndex 类定义：
 
-![image](../img/image.4.png)
+![image 4](https://github.com/tencentmusic/cube-studio/assets/20157705/8986abad-bced-4925-9403-9a893c94132c)
 
 所有索引都可以通过 service_context 设置索引中用到的embedding、llm引擎。
 
@@ -75,12 +76,12 @@ TreeIndex 类定义：
 
 每种索引又能支持不同的检索方式。索引之间又能互相引用、多路执行、自定义，就能衍生出很丰富的索引流程。最后可以经过响应合成器（response synthesier）合成问询，通过 QueryEngine 跟 LLM 交互。在这之上还能通过其他组件（例如节点后处理器和令牌优化器）扩充响应合成器。
 
-![image](../img/image.3.png)
+![image 3](https://github.com/tencentmusic/cube-studio/assets/20157705/ffc5d349-07e9-4c65-b359-cab2990ee10d)
 
 llama_index 的一个价值所在就是支持很多数据形式的 index，通过这些index，用户可以快速对各种数据发起问询：
 
-![image](../img/image.11.png)
+![image 11](https://github.com/tencentmusic/cube-studio/assets/20157705/1bfc4f3d-cd0f-4c08-96c3-8ab5dc63fcb3)
 
 Pandas Index效果：
 
-![image](../img/image.33.png)
+![image 33](https://github.com/tencentmusic/cube-studio/assets/20157705/8421f505-cf57-4257-9203-abd9d8ffd791)
