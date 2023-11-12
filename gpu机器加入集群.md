@@ -42,10 +42,10 @@ notebook=true  用于开发
 
 # 3、部署k8s gpu插件(vgpu)
 
-gpu/nvidia-device-plugin.yml
+gpu/nvidia-device-plugin.yml  
 daemonset 	kube-system/nvidia-device-plugin.会在机器上部署pod，用于scheduler识别改机器可用gpu算力。
 
-gpu/tke-gpu-manager.yaml
+gpu/tke-gpu-manager-1.1.5.yaml  
 daemonset 	kube-system/tke-gpu-manager,会在gpu上虚拟化多张卡，在plugin中不同的虚拟化方式，有可能会占用的方式不同。此处使用的虚拟化方式不影响调用方式
 
 # 4、检查k8s机器 可占用gpu资源。
@@ -60,32 +60,21 @@ status:
     hugepages-1Gi: '0'
     hugepages-2Mi: '0'
     memory: 81846828Ki
-    nvidia.com/gpu: '1'
+    nvidia.com/gpu: '1'                # 英伟达gpu的资源占用
     pods: '61'
-    tencent.com/vcuda-core: '0'
-    tencent.com/vcuda-memory: '0'
-  allocatable:
-    cpu: 19500m
-    ephemeral-storage: '47438316671'
-    hugepages-1Gi: '0'
-    hugepages-2Mi: '0'
-    memory: 74992172Ki
-    nvidia.com/gpu: '1'
-    pods: '61'
-    tencent.com/vcuda-core: '0'
-    tencent.com/vcuda-memory: '0'
+    tencent.com/vcuda-core: '0'        # 虚拟化gpu的可占用
+    tencent.com/vcuda-memory: '0'      # 虚拟化gpu的可占用
 ```
 如果不存在可占用gpu，那可能是因为机器上非k8s之外存在占用。需要先关停机器上的gpu占用进程，然后重启kubelet。 rancher重启kubelet的方法是 docker restart kubelet
 
 # 5、部署k8s监控组件
 daemonset 	monitoring/dcgm-exporter.会在机器上部署pod，用于监控gpu上的使用率
 
-ServiceMonitor 	monitoring/dcgm-exporter-sm.用户暴露gpu指标给prometheus
-
 # 6、调度占用gpu
 直接写占用卡数目，对于异构gpu环境，也可以选择占用的卡型。比如1(T4),2(V100),1(VGPU)
 
 # 6、基于gpu利用率进行弹性伸缩
+
 需要先将gpu指标采集到prometheus，然后再将prometheus指标转变为对象指标控制hpa。
 
 prometheus/prometheus_adapter目录下会部署kube-system/kubeflow-prometheus-adapter用于将prometheus指标转变为对象指标
