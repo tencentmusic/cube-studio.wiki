@@ -1,6 +1,6 @@
 <img width="1437" alt="image" src="https://user-images.githubusercontent.com/20157705/182564530-2c965f5f-407d-4baa-8772-73cb2645901b.png">
 
-# [0 、视频教程](https://space.bilibili.com/2052402241/channel/seriesdetail?sid=2896015)，[ppt](https://cube-studio.oss-cn-hangzhou.aliyuncs.com/%E6%9E%B6%E6%9E%84%E5%92%8C%E5%8A%9F%E8%83%BD%E8%AE%BE%E8%AE%A1.pptx)
+# [0 、视频教程](https://space.bilibili.com/2052402241/channel/seriesdetail?sid=2896015)，[产品介绍](https://cube-studio.oss-cn-hangzhou.aliyuncs.com/cube-studio%E4%BA%A7%E5%93%81%E4%BB%8B%E7%BB%8D.pdf)
 
 
 # 1 、项目简介
