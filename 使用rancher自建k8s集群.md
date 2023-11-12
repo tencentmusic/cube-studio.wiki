@@ -50,18 +50,26 @@ reset_docker.sh 是为了在机器从rancher集群中踢出以后，把rancher�
 
 ```bash
 # 清理历史部署痕迹
-reset_docker.sh
+sh reset_docker.sh
 
 # 需要拉取镜像(这里以2.6.2版本为例)
 wget https://github.com/rancher/rancher/releases/download/v2.6.2/rancher-images.txt
 
 python3 all_image.py > pull_rancher_images.sh
-sh pull_rancher_images.sh
+sh pull_rancher_images.sh 
 
 export RANCHER_CONTAINER_TAG=v2.6.2
 sudo docker run -d --privileged --restart=unless-stopped -p 443:443 --name=myrancher -e AUDIT_LEVEL=3 rancher/rancher:$RANCHER_CONTAINER_TAG
 
+# ubuntu 22.04上
+sudo docker run -d --privileged --restart=unless-stopped -p 443:443 --name=myrancher --cgroupns=host -v /sys/fs/cgroup:/sys/fs/cgroup:rw -e AUDIT_LEVEL=3 rancher/rancher:$RANCHER_CONTAINER_TAG
 ```
+
+# rancher server 启动可能问题
+
+permission denied
+
+mount 查看所属盘是否有noexec 限制
 
 # 部署k8s集群
 
@@ -155,7 +163,7 @@ docker create --volumes-from $RANCHER_CONTAINER_NAME --name rancher-data rancher
 # 先备份一遍
 docker run --volumes-from rancher-data --privileged -v $PWD:/backup alpine tar zcvf /backup/rancher-data-backup.tar.gz /var/lib/rancher
 docker run --name myrancher-new -d --privileged --volumes-from rancher-data --restart=unless-stopped -p 443:443 rancher/rancher:$RANCHER_CONTAINER_TAG
-# 等到上面运行成功
+# 等到新web界面正常打开
 docker rm $RANCHER_CONTAINER_NAME
 ```
 
