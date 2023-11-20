@@ -43,6 +43,85 @@ init_node.sh 是为了初始化机器，可以把自己要做的初始化任务�
 
 reset_docker.sh 是为了在机器从rancher集群中踢出以后，把rancher环境清理干净。
 
+# centos8 初始化
+
+```bash
+#修改/etc/firewalld/firewalld.conf
+#FirewallBackend=nftables
+FirewallBackend=iptables
+
+systemctl stop firewalld
+systemctl disable firewalld
+yum install -y yum-utils device-mapper-persistent-data lvm2
+yum install -y iptables container-selinux iptables-services
+# 加载内核模块
+(
+cat << EOF
+modprobe br_netfilter 
+modprobe ip_tables 
+modprobe iptable_nat 
+modprobe iptable_filter 
+modprobe iptable_mangle 
+modprobe iptable_mangle
+modprobe ip6_tables 
+modprobe ip6table_nat 
+modprobe ip6table_filter 
+modprobe ip6table_mangle 
+modprobe ip6table_mangle
+
+EOF
+)>>  /etc/rc.d/rc.local
+chmod +x /etc/rc.d/rc.local
+sh /etc/rc.d/rc.local
+# 查看加载的内核模块
+lsmod
+sudo echo 'ip_tables' >> /etc/modules
+systemctl start iptables
+systemctl enable iptables
+systemctl start ip6tables
+systemctl enable ip6tables
+systemctl stop nftables
+systemctl disable nftables
+
+
+modinfo iptable_nat
+modinfo ip6table_nat
+
+echo "net.bridge.bridge-nf-call-ip6tables = 1" >> /etc/sysctl.conf
+echo "net.bridge.bridge-nf-call-iptables=1" >> /etc/sysctl.conf
+echo "net.ipv4.ip_forward=1" >> /etc/sysctl.conf
+
+sysctl -p
+
+systemctl restart docker
+
+reboot
+
+# ipv6相关错误可以忽略
+# 查看模块
+# ls /lib/modules/`uname -r`/kernel/net/ipv6/netfilter/
+```
+
+
+# ubuntu 22.04
+
+```bash
+vi /etc/default/grub
+
+GRUB_CMDLINE_LINUX="cgroup_memory=1 cgroup_enable=memory swapaccount=1 systemd.unified_cgroup_hierarchy=0"
+更新
+sudo update-grub
+
+vi  /etc/sysctl.conf
+
+net.bridge.bridge-nf-call-iptables=1
+
+桌面版还要禁用大内存页
+设置vm.nr_hugepages=0
+
+重启
+```
+
 
 # 部署rancher server
 
@@ -60,9 +139,9 @@ sh pull_rancher_images.sh
 
 export RANCHER_CONTAINER_TAG=v2.6.2
 sudo docker run -d --privileged --restart=unless-stopped -p 443:443 --name=myrancher -e AUDIT_LEVEL=3 rancher/rancher:$RANCHER_CONTAINER_TAG
-
-# ubuntu 22.04上
-sudo docker run -d --privileged --restart=unless-stopped -p 443:443 --name=myrancher --cgroupns=host -v /sys/fs/cgroup:/sys/fs/cgroup:rw -e AUDIT_LEVEL=3 rancher/rancher:$RANCHER_CONTAINER_TAG
+# 打开 https://xx.xx.xx.xx:443/ 等待web界面可以打开。预计要1~10分钟
+# 查看登陆密码
+docker logs  myrancher  2>&1 | grep "Bootstrap Password:"
 ```
 
 # rancher server 启动可能问题
