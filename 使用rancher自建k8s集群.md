@@ -50,13 +50,21 @@ reset_docker.sh 是为了在机器从rancher集群中踢出以后，把rancher�
 #FirewallBackend=nftables
 FirewallBackend=iptables
 
-systemctl stop firewalld
-systemctl disable firewalld
 yum install -y yum-utils device-mapper-persistent-data lvm2
 yum install -y iptables container-selinux iptables-services
 # 加载内核模块
 (
 cat << EOF
+
+systemctl stop firewalld
+systemctl disable firewalld
+systemctl stop iptables
+systemctl disable iptables
+systemctl stop ip6tables
+systemctl disable ip6tables
+systemctl stop nftables
+systemctl disable nftables
+
 modprobe br_netfilter 
 modprobe ip_tables 
 modprobe iptable_nat 
@@ -76,13 +84,12 @@ sh /etc/rc.d/rc.local
 # 查看加载的内核模块
 lsmod
 sudo echo 'ip_tables' >> /etc/modules
-systemctl start iptables
-systemctl enable iptables
-systemctl start ip6tables
-systemctl enable ip6tables
-systemctl stop nftables
-systemctl disable nftables
 
+
+systemctl status iptables
+systemctl status ip6tables
+systemctl status nftables
+systemctl status firewalld
 
 modinfo iptable_nat
 modinfo ip6table_nat
@@ -90,7 +97,7 @@ modinfo ip6table_nat
 echo "net.bridge.bridge-nf-call-ip6tables = 1" >> /etc/sysctl.conf
 echo "net.bridge.bridge-nf-call-iptables=1" >> /etc/sysctl.conf
 echo "net.ipv4.ip_forward=1" >> /etc/sysctl.conf
-
+echo "1" >/proc/sys/net/bridge/bridge-nf-call-iptables
 sysctl -p
 
 systemctl restart docker
@@ -134,7 +141,6 @@ sh reset_docker.sh
 # 需要拉取镜像(这里以2.6.2版本为例)
 wget https://github.com/rancher/rancher/releases/download/v2.6.2/rancher-images.txt
 
-python3 all_image.py > pull_rancher_images.sh
 sh pull_rancher_images.sh 
 
 export RANCHER_CONTAINER_TAG=v2.6.2
@@ -234,6 +240,16 @@ services部分的示例（注意缩进对齐）
 并且使用单容器模式部署的时候，如果docker service或者机器重启了，rancher server就会报异常。一般会报wait k3s start的错误。
 因此下面提供一种方案，能使在单容器模式下，机器重启后，rancher server仍可用。
 ```bash
+
+systemctl stop firewalld
+systemctl disable firewalld
+systemctl stop iptables
+systemctl disable iptables
+systemctl stop ip6tables
+systemctl disable ip6tables
+systemctl stop nftables
+systemctl disable nftables
+
 export RANCHER_CONTAINER_NAME=myrancher
 export RANCHER_CONTAINER_TAG=v2.6.2
 
