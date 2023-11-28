@@ -141,7 +141,7 @@ sh reset_docker.sh
 # 需要拉取镜像(这里以2.6.2版本为例)
 wget https://github.com/rancher/rancher/releases/download/v2.6.2/rancher-images.txt
 
-sh pull_rancher_images.sh 
+sh pull_image_rancher.sh
 
 export RANCHER_CONTAINER_TAG=v2.6.2
 sudo docker run -d --privileged --restart=unless-stopped -p 443:443 --name=myrancher -e AUDIT_LEVEL=3 rancher/rancher:$RANCHER_CONTAINER_TAG
