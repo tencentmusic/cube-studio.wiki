@@ -55,7 +55,7 @@
 
 # 3、平台使用简介
 
-* [3.1 、平台用户使用指南](https://github.com/tencentmusic/cube-studio/wiki/%E6%96%B0%E4%BA%BA%E7%94%A8%E6%88%B7%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97)
+* [3.1 、新人用户使用指南](https://github.com/tencentmusic/cube-studio/wiki/%E6%96%B0%E4%BA%BA%E7%94%A8%E6%88%B7%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97)
 
 * [3.2 、构建镜像](https://github.com/tencentmusic/cube-studio/wiki/%E6%9E%84%E5%BB%BA%E9%95%9C%E5%83%8F)
 
