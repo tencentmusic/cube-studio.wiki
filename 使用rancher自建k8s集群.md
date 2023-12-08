@@ -162,7 +162,15 @@ mount 查看所属盘是否有noexec 限制
 
 然后选择kubernetes的版本（注意：这个版本在第一次打开选择页面时可能刷新不出来，需要等待1~2分钟再刷新才能显示）
 
-之后选择编辑yaml文件。
+之后选择编辑yaml文件。 添加kubelet的挂载参数，需要把分布式存储的位置都加入挂载。可以添加一个非根目录的父目录。
+
+```bash
+    kube-controller:
+      ...
+    kubelet:
+      extra_binds:
+        - '/data:/data'
+```
 
 这个yaml文件中控制着k8s基础组件的启动方式。比如kubelet的启动参数，api-server的启动参数等等。
 
