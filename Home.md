@@ -160,7 +160,4 @@
 
 * [4.3、运维指南](https://github.com/tencentmusic/cube-studio/wiki/%E8%BF%90%E7%BB%B4%E6%8C%87%E5%8D%97)
 
-# 5. 、共建指南
-
-* [5.1 、2023年规划](https://github.com/tencentmusic/cube-studio/blob/master/CONTRIBUTING.md)
  
