@@ -255,7 +255,7 @@ services部分的示例（注意缩进对齐）
   
  rancher server 有高可用部署方案，可以参考官网https://rancher.com/docs/rancher/v2.x/en/installation/how-ha-works/
 
-## 10.1、单节点的配置高可用
+## 10.1、单节点的配置高可用(不需要了)
 
 由于官方提供的几种高可用方案，要么需要ssh互联，要么需要跳板机账号密码，这些都无法在idc环境实现。
 并且使用单容器模式部署的时候，如果docker service或者机器重启了，rancher server就会报异常。一般会报wait k3s start的错误。
