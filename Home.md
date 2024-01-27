@@ -7,6 +7,8 @@
 
 * [1.1 、平台简介](https://github.com/tencentmusic/cube-studio/wiki/%E9%A1%B9%E7%9B%AE%E7%AE%80%E4%BB%8B)
 
+* [1.1.1、企业版vs开源版](https://github.com/tencentmusic/cube-studio/wiki/%E4%BC%81%E4%B8%9A%E7%89%88vs%E5%BC%80%E6%BA%90%E7%89%88)
+
 * [1.2 、基础组件介绍](https://github.com/tencentmusic/cube-studio/wiki/%E5%9F%BA%E7%A1%80%E7%BB%84%E4%BB%B6%E4%BB%8B%E7%BB%8D)
 
 * 1.3 、平台架构
