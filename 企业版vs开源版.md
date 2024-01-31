@@ -26,7 +26,7 @@
   width:152pt'>网络</td>
   <td class=xl70 width=421 style='border-top:none;border-left:none;width:316pt'><font
   class="font5">支持非80端口，支持公网/域名，支持反向代理和内网穿透方式访问，</font><font class="font6">支持https</font></td>
-  <td class=xl68 width=297 style='border-top:none;border-left:none;width:223pt'>ip
+  <td class=xl68 width=297 style='border-top:none;border-left:none;width:223pt'>支持非80端口，支持公网/域名，ip
   80端口 http</td>
  </tr>
  <tr height=133 style='mso-height-source:userset;height:100.5pt'>
