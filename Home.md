@@ -162,4 +162,8 @@
 
 * [4.3、运维指南](https://github.com/tencentmusic/cube-studio/wiki/%E8%BF%90%E7%BB%B4%E6%8C%87%E5%8D%97)
 
+# 5、开发
+
+* [5.1、自定义任务模板](https://github.com/tencentmusic/cube-studio/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E4%BB%BB%E5%8A%A1%E6%A8%A1%E6%9D%BF)
+
  
