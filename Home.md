@@ -5,99 +5,99 @@
 
 # 1 、项目简介
 
-* [1.1 、平台简介](https://github.com/tencentmusic/cube-studio/wiki/%E9%A1%B9%E7%9B%AE%E7%AE%80%E4%BB%8B)
+* [1.1 、平台简介](项目简介)
 
-* [1.1.1、企业版vs开源版](https://github.com/tencentmusic/cube-studio/wiki/%E4%BC%81%E4%B8%9A%E7%89%88vs%E5%BC%80%E6%BA%90%E7%89%88)
+* [1.1.1、企业版vs开源版](企业版vs开源版)
 
-* [1.2 、基础组件介绍](https://github.com/tencentmusic/cube-studio/wiki/%E5%9F%BA%E7%A1%80%E7%BB%84%E4%BB%B6%E4%BB%8B%E7%BB%8D)
+* [1.2 、基础组件介绍](基础组件介绍)
 
 * 1.3 、平台架构
 
-  * [1.3.1 、平台架构：云原生基础](https://github.com/tencentmusic/cube-studio/wiki/%E5%B9%B3%E5%8F%B0%E6%9E%B6%E6%9E%84-%E4%BA%91%E5%8E%9F%E7%94%9F%E4%BE%9D%E8%B5%96)
+  * [1.3.1 、平台架构：云原生基础](平台架构-云原生依赖)
 
-  * [1.3.2 、平台架构：算力与分布式存储](https://github.com/tencentmusic/cube-studio/wiki/%E7%AE%97%E5%8A%9B%E4%B8%8E%E5%88%86%E5%B8%83%E5%BC%8F%E5%AD%98%E5%82%A8)
+  * [1.3.2 、平台架构：算力与分布式存储](算力与分布式存储)
 
-  * [1.3.3 、平台架构：prometheus/grafana监控体系](https://github.com/tencentmusic/cube-studio/wiki/prometheus-grafana%E7%9B%91%E6%8E%A7%E4%BD%93%E7%B3%BB)
+  * [1.3.3 、平台架构：prometheus/grafana监控体系](prometheus-grafana监控体系)
 
-  * [1.3.4 、平台架构：分布式训练能力+加速](https://github.com/tencentmusic/cube-studio/wiki/%E5%B9%B3%E5%8F%B0%E6%9E%B6%E6%9E%84%EF%BC%9A%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%AD%E7%BB%83%E8%83%BD%E5%8A%9B-%E5%8A%A0%E9%80%9F)
+  * [1.3.4 、平台架构：分布式训练能力+加速](平台架构：分布式训练能力-加速)
 
-  * [1.3.5 、平台架构：在线开发](https://github.com/tencentmusic/cube-studio/wiki/%E5%9C%A8%E7%BA%BF%E5%BC%80%E5%8F%91)
+  * [1.3.5 、平台架构：在线开发](在线开发)
 
-  * [1.3.6 、平台架构：ML任务流](https://github.com/tencentmusic/cube-studio/wiki/%E5%B9%B3%E5%8F%B0%E6%9E%B6%E6%9E%84-ML%E4%BB%BB%E5%8A%A1%E6%B5%81)
+  * [1.3.6 、平台架构：ML任务流](平台架构-ML任务流)
  
-  * [1.3.7 、平台架构：超参搜索](https://github.com/tencentmusic/cube-studio/wiki/%E5%B9%B3%E5%8F%B0%E6%9E%B6%E6%9E%84-%E8%B6%85%E5%8F%82%E6%90%9C%E7%B4%A2)
+  * [1.3.7 、平台架构：超参搜索](平台架构-超参搜索)
 
-  * [1.3.8 、平台架构：推理服务](https://github.com/tencentmusic/cube-studio/wiki/%E5%B9%B3%E5%8F%B0%E6%9E%B6%E6%9E%84-%E6%8E%A8%E7%90%86%E6%9C%8D%E5%8A%A1)
+  * [1.3.8 、平台架构：推理服务](平台架构-推理服务)
 
-  * [1.3.9、平台架构：RDMA](https://github.com/tencentmusic/cube-studio/wiki/rdma)
+  * [1.3.9、平台架构：RDMA](rdma)
 
 # 2 、平台部署
 
 * [2.1、安装docker](https://github.com/tencentmusic/cube-studio/blob/master/install/kubernetes/rancher/install_docker.md)
 
-* [2.1.1 、初始化机器](https://github.com/tencentmusic/cube-studio/wiki/%E6%9C%BA%E5%99%A8%E5%88%9D%E5%A7%8B%E5%8C%96)
+* [2.1.1 、初始化机器](机器初始化)
 
-* [2.2 、使用rancher自建k8s集群](https://github.com/tencentmusic/cube-studio/wiki/%E4%BD%BF%E7%94%A8rancher%E8%87%AA%E5%BB%BAk8s%E9%9B%86%E7%BE%A4)(可以使用自己的k8s集群)
+* [2.2 、使用rancher自建k8s集群](使用rancher自建k8s集群)(可以使用自己的k8s集群)
 
-* [2.3 、平台单机部署](https://github.com/tencentmusic/cube-studio/wiki/%E5%B9%B3%E5%8F%B0%E5%8D%95%E6%9C%BA%E9%83%A8%E7%BD%B2)
+* [2.3 、平台单机部署](平台单机部署)
 
-* [2.4 、平台多机、多集群、多项目组 部署调度](https://github.com/tencentmusic/cube-studio/wiki/%E5%A4%9A%E6%9C%BA%E3%80%81%E5%A4%9A%E9%9B%86%E7%BE%A4%E3%80%81%E5%A4%9A%E9%A1%B9%E7%9B%AE%E7%BB%84-%E9%83%A8%E7%BD%B2%E8%B0%83%E5%BA%A6)
+* [2.4 、平台多机、多集群、多项目组 部署调度](多机、多集群、多项目组-部署调度)
 
-* [2.5 、gpu机器加入集群](https://github.com/tencentmusic/cube-studio/wiki/gpu%E6%9C%BA%E5%99%A8%E5%8A%A0%E5%85%A5%E9%9B%86%E7%BE%A4)
+* [2.5 、gpu机器加入集群](gpu机器加入集群)
 
 * [2.6、nfs分布式存储部署](https://github.com/tencentmusic/cube-studio/blob/master/install/kubernetes/nfs/NFS%E7%A6%BB%E7%BA%BF%E9%83%A8%E7%BD%B2.md)
 
 * [2.7 、部署harbor私有仓库](https://github.com/tencentmusic/cube-studio/blob/master/install/kubernetes/harbor/readme.md)
 
-* [2.8、替换平台组件](https://github.com/tencentmusic/cube-studio/wiki/%E6%9B%BF%E6%8D%A2%E7%BB%84%E4%BB%B6)
+* [2.8、替换平台组件](替换组件)
 
-* [1.9、alluxio分布式存储部署](https://github.com/tencentmusic/cube-studio/wiki/alluxio%E5%88%86%E5%B8%83%E5%BC%8F%E5%AD%98%E5%82%A8%E9%83%A8%E7%BD%B2)
+* [1.9、alluxio分布式存储部署](alluxio分布式存储部署)
 
-* [2.10、efk ki日志方案](https://github.com/tencentmusic/cube-studio/wiki/efk-ki%E6%97%A5%E5%BF%97%E6%96%B9%E6%A1%88)
+* [2.10、efk ki日志方案](efk-ki日志方案)
 
-* [2.11、在 kubesphere 上搭建 cube studio](https://github.com/tencentmusic/cube-studio/wiki/%E5%9C%A8-kubesphere-%E4%B8%8A%E6%90%AD%E5%BB%BA-cube-studio)
+* [2.11、在 kubesphere 上搭建 cube studio](在-kubesphere-上搭建-cube-studio)
 
 # 3、平台使用简介
 
-* [3.1 、新人用户使用指南](https://github.com/tencentmusic/cube-studio/wiki/%E6%96%B0%E4%BA%BA%E7%94%A8%E6%88%B7%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97)
+* [3.1 、新人用户使用指南](新人用户使用指南)
 
 * 3.2 、项目空间
-  * [3.2.- 、项目空间](https://github.com/tencentmusic/cube-studio/wiki/%E9%A1%B9%E7%9B%AE%E7%A9%BA%E9%97%B4)
-  * [3.2.- 、用户和角色](https://github.com/tencentmusic/cube-studio/wiki/%E7%94%A8%E6%88%B7%E5%92%8C%E8%A7%92%E8%89%B2)
-  * [3.2.- 、资源配置](https://github.com/tencentmusic/cube-studio/wiki/%E8%B5%84%E6%BA%90%E9%85%8D%E7%BD%AE)
+  * [3.2.- 、项目空间](项目空间)
+  * [3.2.- 、用户和角色](用户和角色)
+  * [3.2.- 、资源配置](资源配置)
 
 * 3.3 、数据资产
-  * [3.3.- 、sqllab](https://github.com/tencentmusic/cube-studio/wiki/sqllab)
-  * [3.3.- 、库表](https://github.com/tencentmusic/cube-studio/wiki/%E5%BA%93%E8%A1%A8)
-  * [3.3.- 、指标](https://github.com/tencentmusic/cube-studio/wiki/%E6%8C%87%E6%A0%87)
-  * [3.3.- 、维表](https://github.com/tencentmusic/cube-studio/wiki/%E7%BB%B4%E8%A1%A8)
-  * [3.3.- 、数据集](https://github.com/tencentmusic/cube-studio/wiki/%E6%95%B0%E6%8D%AE%E9%9B%86)
-  * [3.3.- 、标注平台](https://github.com/tencentmusic/cube-studio/wiki/%E6%A0%87%E6%B3%A8%E5%B9%B3%E5%8F%B0)
+  * [3.3.- 、sqllab](sqllab)
+  * [3.3.- 、库表](库表)
+  * [3.3.- 、指标](指标)
+  * [3.3.- 、维表](维表)
+  * [3.3.- 、数据集](数据集)
+  * [3.3.- 、标注平台](标注平台)
 
 
 * 3.4 在线开发
   * [3.4.- 、镜像仓库](镜像仓库)
-  * [3.4.- 、镜像在线构建和管理](https://github.com/tencentmusic/cube-studio/wiki/%E9%95%9C%E5%83%8F%E5%9C%A8%E7%BA%BF%E6%9E%84%E5%BB%BA%E5%92%8C%E7%AE%A1%E7%90%86)
-  * [3.4.- 、在线ide](https://github.com/tencentmusic/cube-studio/wiki/%E5%9C%A8%E7%BA%BF%E5%BC%80%E5%8F%91)
-  * [3.4.- 、数据ETL](https://github.com/tencentmusic/cube-studio/wiki/%E6%95%B0%E6%8D%AEetl)
+  * [3.4.- 、镜像在线构建和管理](镜像在线构建和管理)
+  * [3.4.- 、在线ide](在线开发)
+  * [3.4.- 、数据ETL](数据etl)
 
 * 3.5 模型训练
-  * [3.5.- 模板使用](https://github.com/tencentmusic/cube-studio/wiki/%E4%BB%BB%E5%8A%A1%E6%A8%A1%E6%9D%BF%E4%BD%BF%E7%94%A8)
-  * [3.5.- 任务流](https://github.com/tencentmusic/cube-studio/wiki/%E4%BB%BB%E5%8A%A1%E6%B5%81)
-  * [3.5.- 超参搜索](https://github.com/tencentmusic/cube-studio/wiki/%E5%B9%B3%E5%8F%B0%E6%9E%B6%E6%9E%84-%E8%B6%85%E5%8F%82%E6%90%9C%E7%B4%A2)
+  * [3.5.- 模板使用](任务模板使用)
+  * [3.5.- 任务流](任务流)
+  * [3.5.- 超参搜索](平台架构-超参搜索)
 
 * 3.6 服务化
-  * [3.6.- 内部服务](https://github.com/tencentmusic/cube-studio/wiki/%E5%86%85%E9%83%A8%E6%9C%8D%E5%8A%A1)
-  * [3.6.- 模型服务](https://github.com/tencentmusic/cube-studio/wiki/%E6%A8%A1%E5%9E%8B%E7%AE%A1%E7%90%86%E5%92%8C%E6%9C%8D%E5%8A%A1)
-  * [3.6.- ml-推理服务](https://github.com/tencentmusic/cube-studio/wiki/%E6%8E%A8%E7%90%86%E6%9C%8D%E5%8A%A1%E2%80%90ml)
-  * [3.6.- tfserving-推理服务](https://github.com/tencentmusic/cube-studio/wiki/tfserving-%E6%8E%A8%E7%90%86%E6%9C%8D%E5%8A%A1)
-  * [3.6.- torch-server-推理服务](https://github.com/tencentmusic/cube-studio/wiki/torch-server-%E6%8E%A8%E7%90%86%E6%9C%8D%E5%8A%A1)
-  * [3.6.- triton-推理服务](https://github.com/tencentmusic/cube-studio/wiki/triton-%E6%8E%A8%E7%90%86%E6%9C%8D%E5%8A%A1)
+  * [3.6.- 内部服务](内部服务)
+  * [3.6.- 模型管理与服务](模型管理和服务)
+  * [3.6.- ml-推理服务](推理服务‐ml)
+  * [3.6.- tfserving-推理服务](tfserving-推理服务)
+  * [3.6.- torch-server-推理服务](torch-server-推理服务)
+  * [3.6.- triton-推理服务](triton-推理服务)
 
 * 3.7 AIHUB
-  * [3.7.- AIHUB](https://github.com/tencentmusic/cube-studio/wiki/aihub)
-  * [3.7.- 数据智能](https://github.com/tencentmusic/cube-studio/wiki/%E7%A7%81%E6%9C%89%E7%9F%A5%E8%AF%86%E5%BA%93)
-  * [3.7.- sdk](https://github.com/tencentmusic/cube-studio/wiki/sdk)
+  * [3.7.- AIHUB](aihub)
+  * [3.7.- 数据智能](私有知识库)
+  * [3.7.- sdk](sdk)
 
 * 3.8 、模板使用
   * [模板-数据导入导出-datax(单机)](https://github.com/tencentmusic/cube-studio/tree/master/job-template/job/datax/README.md)
@@ -156,14 +156,14 @@
     
 # 4 、管理员操作说明
 
-* [4.1 、管理员操作指南](https://github.com/tencentmusic/cube-studio/wiki/%E7%AE%A1%E7%90%86%E5%91%98%E6%93%8D%E4%BD%9C%E6%8C%87%E5%8D%97)
+* [4.1 、管理员操作指南](管理员操作指南)
 
-* [4.2 、自定义配置文件](https://github.com/tencentmusic/cube-studio/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6)
+* [4.2 、自定义配置文件](自定义配置文件)
 
-* [4.3、运维指南](https://github.com/tencentmusic/cube-studio/wiki/%E8%BF%90%E7%BB%B4%E6%8C%87%E5%8D%97)
+* [4.3、运维指南](运维指南)
 
 # 5、开发
 
-* [5.1、自定义任务模板](https://github.com/tencentmusic/cube-studio/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E4%BB%BB%E5%8A%A1%E6%A8%A1%E6%9D%BF)
+* [5.1、自定义任务模板](自定义任务模板)
 
  
