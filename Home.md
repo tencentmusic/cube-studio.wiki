@@ -76,7 +76,7 @@
 
 
 * 3.4 在线开发
-  * [3.4.- 、镜像仓库](镜像仓库.md)
+  * [3.4.- 、镜像仓库](镜像仓库)
   * [3.4.- 、镜像在线构建和管理](https://github.com/tencentmusic/cube-studio/wiki/%E9%95%9C%E5%83%8F%E5%9C%A8%E7%BA%BF%E6%9E%84%E5%BB%BA%E5%92%8C%E7%AE%A1%E7%90%86)
   * [3.4.- 、在线ide](https://github.com/tencentmusic/cube-studio/wiki/%E5%9C%A8%E7%BA%BF%E5%BC%80%E5%8F%91)
   * [3.4.- 、数据ETL](https://github.com/tencentmusic/cube-studio/wiki/%E6%95%B0%E6%8D%AEetl)
