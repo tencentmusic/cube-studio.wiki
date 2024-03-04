@@ -1,8 +1,3 @@
-商务合作，采购，扫描二维码咨询管理员
-
- <img border="0" width="200px" src="https://user-images.githubusercontent.com/20157705/219829986-66384e34-7ae9-4511-af67-771c9bbe91ce.jpg" />
-
-
 
 |模块分组|功能|企业版（下划线为企业版本特有）|
 |:-|:--|:--|
