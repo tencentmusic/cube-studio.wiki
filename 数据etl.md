@@ -31,7 +31,7 @@
  - myapp/views/view_etl_pipeline_azkaban.py
  - myapp/views/view_etl_pipeline_dolphinscheduler.py
 
-可以对接不同的调度系统实现多个调度系统在etl中的使用，在创建etl任务流时选择对应的调度引擎，就会使用对应的上诉模块。
+可以对接不同的调度系统实现多个调度系统在etl中的使用，在创建etl任务流时选择对应的调度引擎，就会使用对应的上述模块。
 
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/37d59c05acee47698cd8ad5b09bb104b.png)
 
