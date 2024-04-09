@@ -51,13 +51,15 @@
 
 * [2.8、替换平台组件](替换组件)
 
-* [1.9、alluxio分布式存储部署](alluxio分布式存储部署)
+* [2.9、在 kubesphere 上搭建 cube studio](在-kubesphere-上搭建-cube-studio)
 
-* [2.10、efk ki日志方案](efk-ki日志方案)
+* [2.10、在 k3s 上搭建 cube studio](在 k3s 上搭建 cube studio)
 
-* [2.11、在 kubesphere 上搭建 cube studio](在-kubesphere-上搭建-cube-studio)
+* [2.11、老版本升级方法](版本升级)
 
-* [2.12、老版本升级方法](版本升级)
+* [2.12、alluxio分布式存储部署](alluxio分布式存储部署)
+
+* [2.13、efk ki日志方案](efk-ki日志方案)
 
 # 3、平台使用简介
 
