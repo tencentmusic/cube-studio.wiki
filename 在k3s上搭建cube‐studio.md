@@ -64,6 +64,8 @@ sudo systemctl stop k3s-agent
 sudo systemctl start k3s-agent
 ```
 
+# 部署cube-studio
+
 部署完k3s，就可以按照单机部署cube-studio来部署cube-studio了
 
 将k8s集群的kubeconfig文件复制到install/kubernetes/config文件中，然后执行如下命令，其中xx.xx.xx.xx为机器内网的ip（不是外网ip）
