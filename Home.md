@@ -53,7 +53,7 @@
 
 * [2.9、在 kubesphere 上搭建 cube studio](在-kubesphere-上搭建-cube-studio)
 
-* [2.10、在 k3s 上搭建 cube studio](在 k3s 上搭建 cube studio)
+* [2.10、在k3s上搭建cube-studio](在k3s上搭建cube‐studio)
 
 * [2.11、老版本升级方法](版本升级)
 
