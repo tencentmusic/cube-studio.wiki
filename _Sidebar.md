@@ -1,6 +1,5 @@
 # 开源版本-体验地址
 
-http://114.96.98.168:20080/
 
 # [企业版咨询](https://github.com/tencentmusic/cube-studio/wiki/%E4%BC%81%E4%B8%9A%E7%89%88vs%E5%BC%80%E6%BA%90%E7%89%88)
 
