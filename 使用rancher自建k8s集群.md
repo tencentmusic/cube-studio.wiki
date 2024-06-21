@@ -126,6 +126,8 @@ net.bridge.bridge-nf-call-iptables=1
 桌面版还要禁用大内存页
 设置vm.nr_hugepages=0
 
+sysctl -p
+
 重启
 ```
 
@@ -153,9 +155,24 @@ docker logs  myrancher  2>&1 | grep "Bootstrap Password:"
 
 # 8、rancher server 启动可能问题
 
-permission denied
+ 8.1 如果是ubuntu 20.04以上，按照文章上面的方法修改系统配置
 
-mount 查看所属盘是否有noexec 限制
+ 8.2 如果是centos 8的配置，按照文章上面的方法修改配置
+
+ 8.3 机器docker 存储目录要>100G，内存>8G
+
+ 8.4 要提前拉取镜像sh pull_rancher_images.sh  不然会因为拉取时间过长造成失败。如果拉取不了，可配置docker镜像源 	"registry-mirrors": ["https://docker.m.daocloud.io", "https://dockerproxy.com", "https://docker.mirrors.ustc.edu.cn", "https://docker.nju.edu.cn"],
+
+ 8.5、permission denied类型的报错，mount 查看所属盘是否有noexec 限制
+
+ 8.6 查看rancher server的报错，`docker logs -f myrancher` 查看报错原因，忽略其中同步数据的错误。
+ 
+ 8.7 查看k3s的日志报错，在容器刚重启后，执行 docker exec -it myrancher cat k3s.log > k3s.log 将报错日志保存到本地，在日志中搜索error相关内容。
+
+    如果是k3s启动失败，docker exec -it myrancher cat k3s.log > k3s.log  查看k3s的日志  
+    如果k3s日志报错 iptable的问题，那就按照上面的centos8或者ubuntu22.04配置iptable，  
+    如果k3s日志报错 containerd的问题，那就 docker exec -it myrancher mv /var/lib/rancher/k3s/agent/containerd /varllib/rancher/k3slagent/_containerd  
+    如果k3s日志报错系统内容中没有xx模块，那就降低linux系统内容
 
 # 9、部署k8s集群
 
@@ -178,7 +195,7 @@ mount 查看所属盘是否有noexec 限制
 之后选择编辑yaml文件。 添加kubelet的挂载参数，需要把分布式存储的位置都加入挂载。可以添加一个非根目录的父目录。
 
 ```bash
-    kube-controller:
+    kube-api:
       ...
     kubelet:
       extra_binds:
@@ -231,9 +248,11 @@ services部分的示例（注意缩进对齐）
       extra_args:
         image-gc-high-threshold: 90
         image-gc-low-threshold: 85
+        resolv-conf: "/etc/resolv-src.conf"
       # kubelet挂载主机目录，这样才能使用subpath，所有情况下部署都必加，且仅此处是必须要加的
       extra_binds:
         - '/data:/data'
+        - '/etc/resolv-src.conf:/etc/resolv-src.conf'
     kubeproxy: {}
     scheduler: {}
 ```
@@ -255,7 +274,7 @@ services部分的示例（注意缩进对齐）
   
  rancher server 有高可用部署方案，可以参考官网https://rancher.com/docs/rancher/v2.x/en/installation/how-ha-works/
 
-## 10.1、单节点的配置高可用(不需要了)
+## 10.1、单节点的配置高可用
 
 由于官方提供的几种高可用方案，要么需要ssh互联，要么需要跳板机账号密码，这些都无法在idc环境实现。
 并且使用单容器模式部署的时候，如果docker service或者机器重启了，rancher server就会报异常。一般会报wait k3s start的错误。
