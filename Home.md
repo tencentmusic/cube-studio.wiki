@@ -172,6 +172,9 @@
 
 # 5、开发
 
+
+* [5.0、本地启动调试](https://github.com/tencentmusic/cube-studio/tree/master/install/docker)
+
 * [5.1、代码结构简介](代码结构简介)
 
 * [5.2、数据库结构](数据库结构)
