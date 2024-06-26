@@ -147,6 +147,10 @@ wget https://github.com/rancher/rancher/releases/download/v2.6.2/rancher-images.
 sh pull_rancher_images.sh 
 
 export RANCHER_CONTAINER_TAG=v2.6.2
+
+docker pull ccr.ccs.tencentyun.com/cube-rancher/rancher:$RANCHER_CONTAINER_TAG 
+docker tag ccr.ccs.tencentyun.com/cube-rancher/rancher:$RANCHER_CONTAINER_TAG rancher/rancher:$RANCHER_CONTAINER_TAG
+
 sudo docker run -d --privileged --restart=unless-stopped -p 443:443 --name=myrancher -e AUDIT_LEVEL=3 rancher/rancher:$RANCHER_CONTAINER_TAG
 # 打开 https://xx.xx.xx.xx:443/ 等待web界面可以打开。预计要1~10分钟
 # 查看登陆密码
@@ -167,7 +171,7 @@ docker logs  myrancher  2>&1 | grep "Bootstrap Password:"
 
  8.6 查看rancher server的报错，`docker logs -f myrancher` 查看报错原因，忽略其中同步数据的错误。
  
- 8.7 查看k3s的日志报错，在容器刚重启后，执行 docker exec -it myrancher cat k3s.log > k3s.log 将报错日志保存到本地，在日志中搜索error相关内容。
+ 8.7 查看k3s的日志报错，在容器刚重启后，执行 `docker exec -it myrancher cat k3s.log > k3s.log` 将报错日志保存到本地，在日志中搜索error相关内容。
 
     如果是k3s启动失败，docker exec -it myrancher cat k3s.log > k3s.log  查看k3s的日志  
     如果k3s日志报错 iptable的问题，那就按照上面的centos8或者ubuntu22.04配置iptable，  
