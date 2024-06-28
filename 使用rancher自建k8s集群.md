@@ -141,9 +141,6 @@ sysctl -p
 cd cube-studio/install/kubernetes/rancher/
 sh reset_docker.sh
 
-# 需要拉取镜像(非2.6.2版本需要执行wget，2.6.2版本已拉取过了)
-wget https://github.com/rancher/rancher/releases/download/v2.6.2/rancher-images.txt
-
 sh pull_rancher_images.sh 
 
 export RANCHER_CONTAINER_TAG=v2.6.2
