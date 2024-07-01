@@ -40,7 +40,7 @@ service=true   用于推理
 notebook=true  用于开发
 ```
 
-# 3、部署k8s gpu插件(vgpu)
+# 3、部署k8s gpu插件
 
 gpu/nvidia-device-plugin.yml  
 daemonset 	kube-system/nvidia-device-plugin.会在机器上部署pod，用于scheduler识别改机器可用gpu算力。
@@ -68,4 +68,7 @@ status:
 daemonset 	monitoring/dcgm-exporter.会在机器上部署pod，用于监控gpu上的使用率
 
 # 6、调度占用gpu
+
+配置文件config.py中添加上面的gpu资源在k8s中的资源名。
+
 直接写占用卡数目，对于异构gpu环境，也可以选择占用的卡型。比如1(T4),2(V100),1(VGPU)
