@@ -196,4 +196,42 @@
 * [5.10、各组件镜像构建](各组件镜像构建)
 
 
- 
+ # 其他文件资料
+
+### 视频：  
+
+[产品介绍与演示.mp4](https://cube-studio.oss-cn-hangzhou.aliyuncs.com/video/cube-studio-demonstrate.mp4)  
+
+[操作详解.mov](https://cube-studio.oss-cn-hangzhou.aliyuncs.com/tutorial/%E6%93%8D%E4%BD%9C%E8%AF%A6%E8%A7%A3.mov)    
+
+[代码结构.mov](https://cube-studio.oss-cn-hangzhou.aliyuncs.com/tutorial/%E4%BB%A3%E7%A0%81%E7%BB%93%E6%9E%84.mp4)  
+
+[部署初验.mov](https://cube-studio.oss-cn-hangzhou.aliyuncs.com/tutorial/%E5%95%86%E4%B8%9A%E7%89%88%E9%83%A8%E7%BD%B2%E5%88%9D%E9%AA%8C.mp4)  
+
+### 视频+ppt：
+
+[0-ai训练场景的问题](https://cube-studio.oss-cn-hangzhou.aliyuncs.com/tutorial/mlops%E6%8C%91%E6%88%98.pptx)
+
+[1-整体架构.zip](https://cube-studio.oss-cn-hangzhou.aliyuncs.com/tutorial/1-%E6%95%B4%E4%BD%93%E6%9E%B6%E6%9E%84.zip)  
+
+[2-docker.zip](https://cube-studio.oss-cn-hangzhou.aliyuncs.com/tutorial/2-docker.zip)  
+
+[3-k8s.zip](https://cube-studio.oss-cn-hangzhou.aliyuncs.com/tutorial/3-k8s.zip)  
+
+[4-基础组件.zip](https://cube-studio.oss-cn-hangzhou.aliyuncs.com/tutorial/4-%E5%9F%BA%E7%A1%80%E7%BB%84%E4%BB%B6.zip)  
+
+[5-pipeline.zip](https://cube-studio.oss-cn-hangzhou.aliyuncs.com/tutorial/5-pipeline.zip)  
+
+[6-分布式训练.zip](https://cube-studio.oss-cn-hangzhou.aliyuncs.com/tutorial/6-%E5%88%86%E5%B8%83%E5%BC%8F%E8%AE%AD%E7%BB%83.zip)  
+
+[7-服务.zip](https://cube-studio.oss-cn-hangzhou.aliyuncs.com/tutorial/7-%E6%9C%8D%E5%8A%A1.zip)  
+
+[8-部署和使用.zip](https://cube-studio.oss-cn-hangzhou.aliyuncs.com/tutorial/8-%E9%83%A8%E7%BD%B2%E5%92%8C%E4%BD%BF%E7%94%A8.zip)  
+
+[9-二次开发.zip](https://cube-studio.oss-cn-hangzhou.aliyuncs.com/tutorial/9-%E4%BA%8C%E6%AC%A1%E5%BC%80%E5%8F%91.zip)  
+
+[10-私有知识库.zip](https://cube-studio.oss-cn-hangzhou.aliyuncs.com/tutorial/10-%E7%A7%81%E6%9C%89%E7%9F%A5%E8%AF%86%E5%BA%93.zip)  
+
+### 使用word+验收word
+
+[mlops使用文档](https://cube-studio.oss-cn-hangzhou.aliyuncs.com/docs/mlops-%E5%B9%B3%E5%8F%B0%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.docx)
