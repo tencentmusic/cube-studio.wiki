@@ -34,7 +34,7 @@ swapoff -a
 
 ```shell
 export KKZONE=cn
-curl -sfL https://get-kk.kubesphere.io | VERSION=v3.0.13 sh -
+curl -sfL https://get-kk.kubesphere.io | VERSION=v3.1.2 sh -
 chmod +x kk
 ```
 
@@ -44,15 +44,16 @@ chmod +x kk
 rm -rf  /root/.kube/config
 ```
 
-*  安装 1.21 版本的 k8s
+*  安装 1.25 版本的 k8s
 
 自定义部署最好不要启用servicemesh和monitoring
 ```
 export KKZONE=cn
-./kk create cluster --with-kubernetes v1.21.10 
+./kk create cluster -y --with-kubernetes v1.25.16 --container-manager docker
+
 
 如果自己使用kubeshpere，不使用的化可以不安装kubesphere
-./kk create cluster --with-kubernetes v1.21.10 --with-kubesphere v3.4.1 
+./kk create cluster -y --with-kubernetes v1.25.16 --container-manager docker --with-kubesphere v3.4.1 
 ```
 
 详细安装步骤可以参考 KubeSphere [官方文档](https://kubesphere.io/zh/docs/v3.4/quick-start/all-in-one-on-linux/)
@@ -63,7 +64,7 @@ kubesphere默认账号密码：admin/P@88w0rd
 
 1、对于kubekey部署的ipvs模式的k8s，
 
-  （1）要将start.sh脚本最后面的`kubectl patch svc istio-ingressgateway -n istio-system -p '{"spec":{"externalIPs":["'"$1"'"]}}'`注释掉。取消注释代码`kubectl patch svc istio-ingressgateway -n istio-system -p '{"spec":{"type":"NodePort"}}'`
+  （1）要将install/kubernetes/start.sh脚本最后面的`kubectl patch svc istio-ingressgateway -n istio-system -p '{"spec":{"externalIPs":["'"$1"'"]}}'`注释掉。取消注释代码`kubectl patch svc istio-ingressgateway -n istio-system -p '{"spec":{"type":"NodePort"}}'`
   （2）将配置文件install/kubernetes/cube/overlays/config/config.py中的K8S_NETWORK_MODE 改为ipvs
 
 2、服务nodeport可用端口范围要放大到10~60000
@@ -80,12 +81,8 @@ spec:
     - --service-node-port-range=1-65535      # 添加这一行
     - --advertise-address=172.16.0.17
 
-修改后
+修改后 重启机器
 
-systemctl daemon-reload
-systemctl restart kubelet
-
-然后重启机器
 ````
 
 
@@ -100,6 +97,9 @@ sh start.sh xx.xx.xx.xx
 sh start-with-kubesphere.sh xx.xx.xx.xx
 ```
 
+# 可能的问题
+
+参考<<平台单机部署>> 中的 “部署后排查” 环节
 
 # 配置prometheus替换为kubesphere的
 
