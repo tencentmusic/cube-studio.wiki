@@ -38,7 +38,7 @@
 
 * [2.1.1 、初始化机器](机器初始化)
 
-* [2.2 、使用rancher自建k8s集群](使用rancher自建k8s集群)(可以使用自己的k8s集群)
+* [2.2 、使用rancher自建k8s集群](https://github.com/tencentmusic/cube-studio/blob/master/install/kubernetes/rancher/readme.md)(可以使用自己的k8s集群)
 
 * [2.3 、平台单机部署](平台单机部署)
 
