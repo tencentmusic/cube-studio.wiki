@@ -210,6 +210,8 @@
 
 [部署初验.mov](https://cube-studio.oss-cn-hangzhou.aliyuncs.com/tutorial/%E5%95%86%E4%B8%9A%E7%89%88%E9%83%A8%E7%BD%B2%E5%88%9D%E9%AA%8C.mp4)  
 
+[标注、训练，推理，数据采集全流程](https://cube-studio.oss-cn-hangzhou.aliyuncs.com/pipeline/electric-bicycle/electric-bicycle.mp4)
+
 ### 视频+ppt：
 
 [0-ai训练场景的问题](https://cube-studio.oss-cn-hangzhou.aliyuncs.com/tutorial/mlops%E6%8C%91%E6%88%98.pptx)
@@ -230,9 +232,6 @@
 
 [8-部署和使用.zip](https://cube-studio.oss-cn-hangzhou.aliyuncs.com/tutorial/8-%E9%83%A8%E7%BD%B2%E5%92%8C%E4%BD%BF%E7%94%A8.zip)  
 
-[9-二次开发.zip](https://cube-studio.oss-cn-hangzhou.aliyuncs.com/tutorial/9-%E4%BA%8C%E6%AC%A1%E5%BC%80%E5%8F%91.zip)  
-
-[10-私有知识库.zip](https://cube-studio.oss-cn-hangzhou.aliyuncs.com/tutorial/10-%E7%A7%81%E6%9C%89%E7%9F%A5%E8%AF%86%E5%BA%93.zip)  
 
 ### 使用word+验收word
 
