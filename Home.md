@@ -36,8 +36,6 @@
 
 * [2.1、安装docker](https://github.com/data-infra/cube-studio/blob/main/install/kubernetes/rancher/install_docker.md)或者[安装containerd](https://github.com/data-infra/cube-studio/blob/main/install/kubernetes/rancher/install_containerd.md)
 
-* [2.1.1 、初始化机器](https://github.com/data-infra/cube-studio/wiki/机器初始化)
-
 * [2.2 、使用rancher自建k8s集群](https://github.com/data-infra/cube-studio/blob/main/install/kubernetes/rancher/readme.md)(可以使用自己的k8s集群)
 
 * [2.3 、平台单机部署](https://github.com/data-infra/cube-studio/wiki/平台单机部署)
