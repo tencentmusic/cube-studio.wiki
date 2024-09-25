@@ -183,7 +183,7 @@
 
 * [5.4、标准化增删改查接口](https://github.com/data-infra/cube-studio/wiki/标准化增删改查接口)
 
-* [5.5、自定义菜单](https://github.com/data-infra/cube-studio/wiki/自定义菜单)
+* [5.5、自定义菜单](https://github.com/data-infra/cube-studio/wiki/菜单自定义)
 
 * [5.6、自定义登录和推送](https://github.com/data-infra/cube-studio/wiki/自定义登录和推送)
 
